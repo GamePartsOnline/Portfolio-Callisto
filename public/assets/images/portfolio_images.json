@@ -1744,11 +1744,16 @@
       "description": "Graphics: Callisto.\n\nhttps://demozoo.org/productions/288268/"
     },
     {
-      "filename": "Restauration/panthera/panthera-caisse.jpg",
+      "filename": "Restauration/panthera/panthera-vitre-vecto.jpg",
       "category": "gaming",
-      "title": "Gottlieb Panthera : caisse & restauration",
+      "title": "Gottlieb Panthera : vitre & caisse (avant/après)",
       "year": 2018,
-      "description": "Travail de restauration esthétique sur la caisse du flipper Gottlieb Panthera chez GPO SARL."
+      "description": "Restauration et vectorisation complète de la vitre (backglass) et de la caisse du flipper Gottlieb Panthera chez GPO SARL.",
+      "gallery": [
+        "Restauration/panthera/panthera-vitre-vecto.jpg",
+        "Restauration/panthera/panthera-vitre-avant.jpg",
+        "Restauration/panthera/panthera-caisse.jpg"
+      ]
     },
     {
       "filename": "aquarelle/Latortue.jpg",
