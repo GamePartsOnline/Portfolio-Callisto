@@ -67,7 +67,7 @@ export function initDemosceneEasterEgg(): void {
       "<div>" +
       '  <div class="demo-ee-copper" aria-hidden="true"></div>' +
       '  <div class="demo-ee-scroller-wrap">' +
-      '    <span class="demo-ee-scroller">*** GREETINGS TO ALL SCENERS &amp; CREATORS *** THANKS TO : ALL SCENERS * ALL GROUPS : FLUSH ^ GPO ^ VITAL-MOTION! ^ SYN[RJ] ^ SILICIUM ^ NEW C-REX ^ RBBS ^ CALODOX *** 66+ PRODUCTIONS ON DEMOZOO *** KEEP DRAWING, KEEP CODING, KEEP CREATING ***</span>' +
+      '    <span class="demo-ee-scroller">*** GREETINGS TO ALL SCENERS &amp; CREATORS *** CTRL-ALT-TEST : THANKS MEEHHHH *** THANKS TO : ALL SCENERS * ALL GROUPS : FLUSH ^ GPO ^ VITAL-MOTION! ^ SYN[RJ] ^ SILICIUM ^ NEW C-REX ^ RBBS ^ CALODOX *** 66+ PRODUCTIONS ON DEMOZOO *** KEEP DRAWING, KEEP CODING, KEEP CREATING ***</span>' +
       "  </div>" +
       "</div>";
 
