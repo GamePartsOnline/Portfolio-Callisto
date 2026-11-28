@@ -5,12 +5,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout
   title="Journal technique | Callisto Arts"
-  description="Journal technique Callisto Arts : retours d'expérience concrets sur le développement full-stack, les API, la performance web et l'IA."
+  description="Notes techniques Callisto Arts : retours concrets sur le développement web, les API et la performance."
   canonical="https://callistoarts.com/build-log.html"
   ogType="article"
   ogUrl="https://callistoarts.com/build-log.html"
   ogTitle="Journal technique | Callisto Arts"
-  ogDescription="Preuves techniques publiques : problèmes résolus, arbitrages d'architecture et retours d'expérience."
+  ogDescription="Notes techniques : problèmes rencontrés sur mes projets et solutions mises en place."
   ogImage="https://callistoarts.com/assets/images/graphics/Chromatic.jpg"
   bodyClass="legal-page-body build-log-body"
   mainClass="legal-page-main build-log-main"
@@ -21,19 +21,15 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     <header class="legal-page-header build-log-header">
       <h1 class="build-log-title" data-i18n="buildLogPage.title">Journal technique</h1>
       <p class="build-log-subtitle" data-i18n="buildLogPage.subtitle">
-        Journal technique — preuve de travail
+        Notes techniques et retours de développement
       </p>
       <p class="build-log-lead" data-i18n="buildLogPage.lead">
-        Les clients n’achètent pas seulement du code — ils achètent votre capacité à démêler des problèmes difficiles. Cette page est mon <strong>journal d’ingénierie public</strong> : contraintes réelles, essais infructueux, et ce qui a vraiment fait avancer le projet. (The Hacking Project / THP fait partie de la façon dont j’affine ce métier.)
+        Notes sur des problèmes rencontrés au fil de mes projets web et sur les solutions mises en place.
       </p>
       <p class="legal-page-updated build-log-updated" data-i18n="buildLogPage.updatedLine">
-        Mis à jour avril 2026 · Nouvelles entrées au fil des livraisons
+        Mis à jour avril 2026
       </p>
     </header>
-
-    <p class="build-log-lang-note" data-i18n="buildLogPage.articlesLangNote">
-      Chaque article est rédigé en <strong>deux versions</strong> (FR/EN) dans le HTML ; l’affichage suit la langue du site.
-    </p>
 
     <article
       id="satellite-i18n"
@@ -42,7 +38,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       itemtype="https://schema.org/TechArticle"
     >
       <h2 itemprop="headline" data-i18n="buildLogArticle.satellite.headline">
-        Les pages satellites n’avaient pas de sélecteur de langue — le correctif
+        Sélecteur de langue sur les pages secondaires
       </h2>
 
       <div class="build-log-body-locale build-log-body-locale--fr" lang="fr">
@@ -51,35 +47,29 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           <time itemprop="datePublished" datetime="2026-04-01">avril 2026</time>
         </p>
         <p>
-          <strong>Contexte.</strong> L’accueil du portfolio utilise un modèle i18n hybride (français dans le HTML, <code>i18n.json</code> pour l’anglais, langue stockée dans <code>localStorage</code>). Les pages journal, services et mentions reprenaient la même barre visuellement mais <strong>sans</strong> <code>script.js</code> et <strong>sans</strong> sélecteur FR/EN. Si vous aviez choisi l’anglais sur l’accueil, le clic sur « Journal technique » ouvrait une coquille <strong>uniquement en anglais</strong>, <strong>sans retour</strong> vers le français dans l’interface — déroutant.
+          <strong>Contexte.</strong> L'accueil du portfolio gère le français et l'anglais via <code>i18n.json</code> et <code>localStorage</code>. Les pages secondaires (journal, services, mentions légales) reprenaient la même barre de navigation, mais sans charger le script i18n ni le bouton FR/EN. Un visiteur passé en anglais sur l'accueil ne pouvait donc plus revenir en français depuis ces pages.
         </p>
-        <h3 class="build-log-h3">Ce qui posait problème</h3>
+        <h3 class="build-log-h3">Problème identifié</h3>
         <ul class="build-log-list">
           <li>
-            L’état de langue ne vivait que là où <code>script.js</code> s’exécutait (<code>index.html</code> principal), pas sur les routes secondaires.
+            L'état de langue n'était lu que sur <code>index.html</code>, pas sur les routes secondaires.
           </li>
           <li>
-            <code>updateDocumentTitleFromI18n</code> pouvait écraser les titres des pages satellites avec le méta-titre de l’accueil — autre aspérité.
+            La fonction <code>updateDocumentTitleFromI18n</code> pouvait écraser le titre des pages secondaires avec celui de l'accueil.
           </li>
         </ul>
-        <h3 class="build-log-h3">Ce que j’ai changé</h3>
+        <h3 class="build-log-h3">Correctif</h3>
         <ul class="build-log-list">
           <li>
-            Charger le même <code>script.js</code> sur <code>build-log.html</code>, <code>services.html</code> et <code>mentions-legales.html</code>, avec les liens de nav et le pied de page en <code>data-i18n</code> comme l’accueil, plus le sélecteur FR/EN.
+            Chargement du même script d'initialisation sur <code>build-log.html</code>, <code>services.html</code> et <code>mentions-legales.html</code>, avec les attributs <code>data-i18n</code> et le sélecteur FR/EN.
           </li>
           <li>
-            Ajout de clés dans <code>i18n.json</code> (<code>nav.home</code>, <code>nav.toggleAria</code>, <code>subpage.backToHome</code>) et incrément du paramètre de cache JSON.
-          </li>
-          <li>
-            Limitation des mises à jour du titre document à l’accueil (présence de <code>#heroSlides</code>) pour que « Build Log | … » reste correct.
+            Ajout des clés manquantes dans <code>i18n.json</code> (<code>nav.home</code>, <code>nav.toggleAria</code>, <code>subpage.backToHome</code>) et limitation de la mise à jour du titre d'accueil à la présence de <code>#heroSlides</code>.
           </li>
         </ul>
         <h3 class="build-log-h3">Résultat</h3>
         <p>
-          Les visiteurs gardent une préférence de langue cohérente sur le site statique ; la navigation et le chrome suivent FR/EN comme partout ailleurs.
-        </p>
-        <p class="build-log-takeaway">
-          <strong>Enseignement.</strong> Si vous persistez la langue d’interface côté client, chaque route HTML qui partage le chrome doit charger le même bootstrap — sinon vous livrez une porte piégée.
+          La langue choisie reste cohérente sur l'ensemble du site, navigation et titres compris.
         </p>
       </div>
 
@@ -89,35 +79,29 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           <time datetime="2026-04-01">April 2026</time>
         </p>
         <p itemprop="description">
-          <strong>Context.</strong> The portfolio home uses a hybrid i18n model (French in HTML, <code>i18n.json</code> for English, language stored in <code>localStorage</code>). The journal, services, and legal pages reused the same nav visually but shipped <strong>without</strong> <code>script.js</code> and <strong>without</strong> the FR/EN control. If you had chosen English on the home page, clicking “Journal technique” landed you on an English-only shell with <strong>no way back</strong> to French from the UI — confusing and easy to mistake for “the whole site is EN only”.
+          <strong>Context.</strong> The portfolio home handles French and English via <code>i18n.json</code> and <code>localStorage</code>. Secondary pages (build log, services, legal notices) shared the same navigation bar visually, but without loading the i18n script or the FR/EN toggle. Visitors who switched to English on the home page had no way to switch back to French from those pages.
         </p>
-        <h3 class="build-log-h3">What was going wrong</h3>
+        <h3 class="build-log-h3">Issue</h3>
         <ul class="build-log-list">
           <li>
-            Language state lived only where <code>script.js</code> ran (main <code>index.html</code>), not on secondary routes.
+            Language state was only read on <code>index.html</code>, not on secondary routes.
           </li>
           <li>
-            <code>updateDocumentTitleFromI18n</code> could overwrite satellite page titles with the home meta title when i18n applied — another rough edge.
+            <code>updateDocumentTitleFromI18n</code> could overwrite secondary page titles with the home page title.
           </li>
         </ul>
-        <h3 class="build-log-h3">What I changed</h3>
+        <h3 class="build-log-h3">Fix</h3>
         <ul class="build-log-list">
           <li>
-            Load the same <code>script.js</code> on <code>build-log.html</code>, <code>services.html</code>, and <code>mentions-legales.html</code>, with nav links and footer wired through <code>data-i18n</code> like the home page, plus the FR/EN switch.
+            Loaded the same bootstrap script on <code>build-log.html</code>, <code>services.html</code>, and <code>mentions-legales.html</code>, with <code>data-i18n</code> attributes and the FR/EN switch.
           </li>
           <li>
-            Added keys in <code>i18n.json</code> (<code>nav.home</code>, <code>nav.toggleAria</code>, <code>subpage.backToHome</code>) and bumped the JSON cache query string.
-          </li>
-          <li>
-            Restricted document-title updates from i18n to the home page (presence of <code>#heroSlides</code>) so “Build Log | …” stays correct.
+            Added missing keys in <code>i18n.json</code> (<code>nav.home</code>, <code>nav.toggleAria</code>, <code>subpage.backToHome</code>) and scoped the home title update to pages containing <code>#heroSlides</code>.
           </li>
         </ul>
         <h3 class="build-log-h3">Result</h3>
         <p>
-          Users keep one consistent language preference across the static site; navigation and chrome follow FR/EN everywhere (including full article bodies in both languages on this page).
-        </p>
-        <p class="build-log-takeaway">
-          <strong>Takeaway.</strong> If you persist UI language client-side, every top-level HTML route that shares chrome must load the same bootstrap — or you ship a trap door.
+          Language preference now stays consistent across the entire static site.
         </p>
       </div>
     </article>
@@ -129,94 +113,88 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       itemtype="https://schema.org/TechArticle"
     >
       <h2 itemprop="headline" data-i18n="buildLogArticle.llmLatency.headline">
-        D’environ 5&nbsp;s à ~1&nbsp;s sur un appel API type OpenAI
+        Réduire la latence d'un appel API LLM de 5 s à 1 s
       </h2>
 
       <div class="build-log-body-locale build-log-body-locale--fr" lang="fr">
         <p class="build-log-meta">
-          <span itemprop="author">Callisto</span> · THP / backend ·
+          <span itemprop="author">Callisto</span> · Backend / API ·
           <time itemprop="datePublished" datetime="2026-03-01">mars 2026</time>
         </p>
         <p>
-          <strong>Contexte.</strong> Une petite fonctionnalité devait s’appuyer sur un modèle de langage pour classifier l’intention utilisateur avant d’enchaîner une logique plus lourde. La première version était « simple » : un appel HTTP, attendre la complétion complète, puis bifurquer. En pratique, la latence perçue tournait autour de <strong>cinq secondes</strong> — inacceptable pour un flux interactif.
+          <strong>Contexte.</strong> Une fonctionnalité devait classer l'intention d'un utilisateur avant de déclencher un traitement. La première version envoyait une requête HTTP classique et attendait la réponse JSON complète, ce qui portait le temps d'attente autour de 5 secondes.
         </p>
-        <h3 class="build-log-h3">Ce qui posait problème</h3>
+        <h3 class="build-log-h3">Problème identifié</h3>
         <ul class="build-log-list">
           <li>
-            J’attendais un <strong>JSON de complétion complète</strong> avant toute action dans l’interface — pas de streaming, pas de sortie anticipée quand la confiance était déjà suffisante.
+            Attente de la fin complète de génération avant de déclencher la suite côté interface.
           </li>
           <li>
-            Le prompt emportait du <strong>contexte redondant</strong> à chaque requête (instructions statiques répétées au lieu d’être mises en cache ou raccourcies).
+            Prompt système trop long renvoyé à chaque requête.
           </li>
           <li>
-            Le travail en aval s’exécutait <strong>en série</strong> après le retour du LLM : le chronomètre continuait même une fois la partie modèle terminée.
+            Appels en aval exécutés séquentiellement après la réponse du modèle.
           </li>
         </ul>
-        <h3 class="build-log-h3">Ce que j’ai changé</h3>
+        <h3 class="build-log-h3">Correctif</h3>
         <ul class="build-log-list">
           <li>
-            Passage au mode <strong>streaming</strong> de l’API et lecture du premier libellé à forte confiance à partir de jetons partiels — assez pour enchaîner sans attendre le dernier octet.
+            Activation du streaming pour récupérer le libellé d'intention dès les premiers tokens reçus.
           </li>
           <li>
-            Instructions système stables regroupées dans un <strong>gabarit minimal</strong> et exemples réduits au strict nécessaire (few-shot, pas un manuel).
+            Allègement du prompt système à l'essentiel avec deux exemples courts.
           </li>
           <li>
-            Là où la stack le permettait, <strong>E/S indépendantes en parallèle</strong> après la première fenêtre de jetons (ex. préchargement selon l’intention prédite).
+            Exécution en parallèle des chargements indépendants dès que l'intention est connue.
           </li>
         </ul>
         <h3 class="build-log-h3">Résultat</h3>
         <p>
-          Le temps de bout en bout du « happy path » est descendu à environ <strong>une seconde</strong> en conditions typiques — pas de magie : mesurer, supprimer les attentes inutiles, refuser de bloquer l’UI sur une complétion complète quand un signal partiel suffit.
-        </p>
-        <p class="build-log-takeaway">
-          <strong>Enseignement.</strong> La maturité technique, ce n’est pas seulement connaître les API — c’est savoir <em>lire la latence</em>, remettre en cause les habitudes séquentielles, et livrer des correctifs incrémentaux que l’on peut prouver avec des chiffres.
+          Le temps de réponse sur le parcours nominal est passé d'environ 5 secondes à environ 1 seconde.
         </p>
       </div>
 
       <div class="build-log-body-locale build-log-body-locale--en" lang="en">
         <p class="build-log-meta">
-          <span>Callisto</span> · THP / backend focus ·
+          <span>Callisto</span> · Backend / API ·
           <time datetime="2026-03-01">March 2026</time>
         </p>
         <p itemprop="description">
-          <strong>Context.</strong> A small feature needed a language model to classify user intent before running heavier logic. The first version was “simple”: one HTTP call, wait for the full completion, then branch. In practice, perceived latency hovered around <strong>five seconds</strong> — unacceptable for an interactive flow.
+          <strong>Context.</strong> A feature needed to classify user intent before running a downstream action. The first version sent a standard HTTP request and waited for the full JSON completion, resulting in around 5 seconds of latency.
         </p>
-        <h3 class="build-log-h3">What was going wrong</h3>
+        <h3 class="build-log-h3">Issue</h3>
         <ul class="build-log-list">
           <li>
-            I was waiting for a <strong>full completion JSON</strong> before doing anything in the UI — no streaming, no early exit when confidence was already high enough.
+            Waiting for the complete response before updating the UI or triggering the next step.
           </li>
           <li>
-            The prompt carried <strong>redundant context</strong> on every request (static instructions repeated instead of cached or shortened).
+            Oversized system prompt sent on every request.
           </li>
           <li>
-            Downstream work ran <strong>sequentially</strong> after the LLM returned, so the clock kept running even when the model part was done.
+            Downstream work running sequentially after the model finished.
           </li>
         </ul>
-        <h3 class="build-log-h3">What I changed</h3>
+        <h3 class="build-log-h3">Fix</h3>
         <ul class="build-log-list">
           <li>
-            Switched to the API’s <strong>streaming</strong> mode and parsed the first high-confidence label from partial tokens — enough to trigger the next step without waiting for the last byte.
+            Switched to streaming mode to read the intent label from the first received tokens.
           </li>
           <li>
-            Moved stable system instructions to a <strong>minimal template</strong> and stripped examples to what the classifier actually needed (few-shot, not a manual).
+            Trimmed the system prompt down to the minimum instructions and two short examples.
           </li>
           <li>
-            Where the stack allowed it, ran <strong>independent I/O in parallel</strong> after the first token window (e.g. prefetching data keyed by predicted intent).
+            Ran independent I/O in parallel as soon as the intent was detected.
           </li>
         </ul>
         <h3 class="build-log-h3">Result</h3>
         <p>
-          End-to-end time for the “happy path” dropped to about <strong>one second</strong> in typical conditions — not magic, just measuring, cutting wasted waits, and refusing to block the UI on a full completion when a partial signal is enough.
-        </p>
-        <p class="build-log-takeaway">
-          <strong>Takeaway.</strong> Seniority isn’t only knowing APIs — it’s knowing how to <em>read latency</em>, question sequential habits, and ship incremental fixes you can prove with numbers.
+          End-to-end latency on the main flow dropped from around 5 seconds to about 1 second.
         </p>
       </div>
     </article>
 
     <p class="build-log-footer-note" data-i18n="buildLogPage.footerNote">
-      D’autres études de cas (cache, auth, cas limites) seront ajoutées ici. Envie du même type d’analyse sur votre stack ?
+      D'autres notes seront ajoutées au fil des projets. Pour me contacter :
       <a href="/index.html#contact">Contact</a>.
     </p>
 

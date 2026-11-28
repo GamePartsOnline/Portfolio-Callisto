@@ -693,37 +693,33 @@
       "en": "Build Log"
     },
     "subtitle": {
-      "fr": "Journal technique : preuve de travail",
-      "en": "Build journal — proof of work"
+      "fr": "Notes techniques et retours de développement",
+      "en": "Technical notes and development logs"
     },
     "lead": {
-      "fr": "Les clients n’achètent pas seulement du code : ils achètent votre capacité à démêler des problèmes difficiles. Cette page est mon <strong>journal d’ingénierie public</strong> : contraintes réelles, essais infructueux, et ce qui a vraiment fait avancer le projet. (The Hacking Project / THP fait partie de la façon dont j’affine ce métier.)",
-      "en": "Clients don’t only buy code — they buy your ability to untangle hard problems. This page is my <strong>public engineering journal</strong>: real constraints, failed attempts, and what actually moved the needle. (The Hacking Project / THP is part of how I sharpen that craft.)"
+      "fr": "Notes sur des problèmes rencontrés au fil de mes projets web et sur les solutions mises en place.",
+      "en": "Notes on technical issues encountered across my projects and how I resolved them."
     },
     "updatedLine": {
-      "fr": "Mis à jour avril 2026 · Nouvelles entrées au fil des livraisons",
-      "en": "Updated April 2026 · New entries as I ship them"
-    },
-    "articlesLangNote": {
-      "fr": "Chaque article est rédigé en <strong>deux versions</strong> (FR/EN) dans le HTML ; l’affichage suit la langue du site (<code>&lt;html lang&gt;</code>).",
-      "en": "Each article is written in <strong>two versions</strong> (FR/EN) in the HTML; display follows the site language (<code>&lt;html lang&gt;</code>)."
+      "fr": "Mis à jour avril 2026",
+      "en": "Updated April 2026"
     },
     "footerNote": {
-      "fr": "D’autres études de cas (cache, auth, cas limites) seront ajoutées ici. Envie du même type d’analyse sur votre stack ? <a href=\"index.html#contact\">Contact</a>.",
-      "en": "More case studies (caching, auth, edge cases) will land here. Want a similar breakdown on your stack? <a href=\"index.html#contact\">Get in touch</a>."
+      "fr": "D'autres notes seront ajoutées au fil des projets. Pour me contacter : <a href=\"index.html#contact\">Contact</a>.",
+      "en": "More notes will be added over time. To get in touch: <a href=\"index.html#contact\">Contact</a>."
     }
   },
   "buildLogArticle": {
     "satellite": {
       "headline": {
-        "fr": "Les pages satellites n’avaient pas de sélecteur de langue : le correctif",
-        "en": "Satellite pages had no language switch — here is the fix"
+        "fr": "Sélecteur de langue sur les pages secondaires",
+        "en": "Language switch on secondary pages"
       }
     },
     "llmLatency": {
       "headline": {
-        "fr": "D’environ 5&nbsp;s à ~1&nbsp;s sur un appel API type OpenAI",
-        "en": "How I took an OpenAI-style API path from ~5s down to ~1s"
+        "fr": "Réduire la latence d'un appel API LLM de 5 s à 1 s",
+        "en": "Reducing LLM API latency from 5s to 1s"
       }
     }
   },
