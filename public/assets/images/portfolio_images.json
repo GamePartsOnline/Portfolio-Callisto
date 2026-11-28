@@ -21,8 +21,16 @@
       "label": "Photos"
     },
     {
-      "id": "gaming",
-      "label": "Gaming Artwork"
+      "id": "arcades",
+      "label": "Arcades"
+    },
+    {
+      "id": "flipper",
+      "label": "Pinball"
+    },
+    {
+      "id": "autres-jeux",
+      "label": "Other Games"
     },
     {
       "id": "logo",
@@ -278,7 +286,7 @@
     },
     {
       "filename": "Restauration/arcade-orbituary/orbituary-01.jpg",
-      "category": "gaming",
+      "category": "arcades",
       "title": "Borne d'arcade Orbituary (PM)",
       "year": 2026,
       "description": "Conception graphique complète d'une borne d'arcade sur mesure GPO SARL (côtés, façade et marquee) sur le thème Orbituary. Nouveau catalogue arcade (Calaméo) : https://www.calameo.com/read/0074041203420c02259f4",
@@ -289,7 +297,7 @@
     },
     {
       "filename": "Restauration/arcade-retro80-pm31/retro80-pm31-01.jpg",
-      "category": "gaming",
+      "category": "arcades",
       "title": "Borne d'arcade Rétro 80",
       "year": "2025-2026",
       "description": "Habillage graphique complet de bornes d'arcade GPO SARL dans un style néon années 80 (versions petit modèle PM31 et grand modèle GM). Portfolio historique bornes d'arcade (Calaméo) : https://www.calameo.com/read/0067724385f999c7cebbb",
@@ -300,7 +308,7 @@
     },
     {
       "filename": "Restauration/bronco/bronco-vecto-1-p1.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Gottlieb Bronco : restauration & vectorisation",
       "year": 2026,
       "description": "Restauration complète avant/après et vectorisation du flipper Gottlieb Bronco chez GPO SARL (pochoirs, caisse, fronton et palette graphique).",
@@ -878,14 +886,14 @@
     },
     {
       "filename": "Restauration/mars-god-of-war/mars-god-of-war-decor.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Gottlieb Mars God of War : décors de plateau",
       "year": 2024,
       "description": "Vectorisation et préparation des tracés de découpe pour la restauration des décors du flipper Gottlieb Mars God of War chez GPO SARL."
     },
     {
       "filename": "Restauration/dodge-city/dodge-city-presentation.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Gottlieb Dodge City : décals & vectorisation",
       "year": 2024,
       "description": "Restauration graphique et vectorisation des pochoirs et décals de caisse et fronton du flipper Gottlieb Dodge City chez GPO SARL.",
@@ -992,7 +1000,7 @@
     },
     {
       "filename": "Restauration/king-of-steel/wms-king-of-steel-01.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Williams King of Steel : restauration & vectorisation",
       "year": 2024,
       "description": "Restauration esthétique et vectorisation complète du flipper Williams King of Steel chez GPO SARL : retouche plateau, décals et préparation impression.",
@@ -1079,7 +1087,7 @@
     },
     {
       "filename": "Restauration/comet/7a20f0180599457.650d512ac33e9.jpg",
-      "category": "gaming",
+      "category": "autres-jeux",
       "title": "COMET 1934/1935 : restauration machine à sous",
       "year": 2023,
       "description": "Restauration esthétique d'une machine à sous de 1934/1935 chez GPO SARL : fidélité typographique, colorimétrie et décors. Galerie Behance : https://www.behance.net/gallery/180599457/Restauration-dune-machine-a-sous-de-19341935-COMET",
@@ -1091,7 +1099,7 @@
     },
     {
       "filename": "Restauration/Firepower/eed6a2178828639.64eef8c251048.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Williams Firepower : restauration",
       "year": 2023,
       "description": "Restauration esthétique complète chez GPO SARL : décals, plateau, retouche graphique et impression Roland VersaWorks. Galerie Behance : https://www.behance.net/gallery/178828639/FIREPOWER-WILLIAMS-by-GPO-SARL",
@@ -1108,7 +1116,7 @@
     },
     {
       "filename": "Restauration/nineball/e0ef31178829897.64eefd4294037.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Stern Nineball : restauration",
       "year": 2023,
       "description": "Restauration esthétique complète chez GPO SARL : vectorisation, retouche PAO et impression numérique. Galerie Behance : https://www.behance.net/gallery/178829897/NINEBALL-STERN-by-GPO-SARL",
@@ -1120,7 +1128,7 @@
     },
     {
       "filename": "Restauration/blackout/6aee87178832729.64ef07958fcc5.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Williams Blackout : restauration",
       "year": 2023,
       "description": "Restauration esthétique complète chez GPO SARL : vectorisation, retouche PAO et impression numérique. Galerie Behance : https://www.behance.net/gallery/178832729/BLACKOUT-Williams-by-GPO-SARL",
@@ -1222,7 +1230,7 @@
       "description": "Vidéo d'animation demoscene (2023)."
     },
     {
-      "category": "gaming",
+      "category": "autres-jeux",
       "youtubeId": "HLdNMPZUMl4",
       "videoUrl": "https://youtu.be/HLdNMPZUMl4",
       "title": "GPO : push-push manufacturing",
@@ -1686,14 +1694,14 @@
     },
     {
       "filename": "Restauration/disco-fever/disco-fever-avant-apres.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Williams Disco Fever : restauration décor avant/après",
       "year": 2020,
       "description": "Comparatif avant/après de la restauration et vectorisation d'un décor de plateau du flipper Williams Disco Fever chez GPO SARL."
     },
     {
       "filename": "Restauration/pink-panther/pink-panther-plateau.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Gottlieb Pink Panther : vectorisation du plateau",
       "year": 2020,
       "description": "Vectorisation complète haute précision du plateau du flipper Gottlieb Pink Panther chez GPO SARL."
@@ -1745,7 +1753,7 @@
     },
     {
       "filename": "Restauration/panthera/panthera-vitre-vecto.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Gottlieb Panthera : vitre & caisse (avant/après)",
       "year": 2018,
       "description": "Restauration et vectorisation complète de la vitre (backglass) et de la caisse du flipper Gottlieb Panthera chez GPO SARL.",
@@ -2021,7 +2029,7 @@
     },
     {
       "filename": "Restauration/star-trek-tng/stng-caisse-avant.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Williams Star Trek TNG : décals de caisse",
       "year": 2018,
       "description": "Création et restauration des décals de caisse du flipper Williams Star Trek The Next Generation chez GPO SARL.",
@@ -2034,7 +2042,7 @@
     },
     {
       "filename": "Restauration/diamond-lady/diamond-lady-caisse-avant.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Gottlieb Diamond Lady : restauration plateau & caisse",
       "year": 2018,
       "description": "Restauration esthétique du plateau, des décors et de la caisse du flipper Gottlieb Diamond Lady chez GPO SARL.",
@@ -2059,7 +2067,7 @@
     },
     {
       "filename": "Restauration/target-alpha/target-alpha-caisse-cote.jpg",
-      "category": "gaming",
+      "category": "flipper",
       "title": "Gottlieb Target Alpha : caisse, fronton & vitre",
       "year": 2017,
       "description": "Restauration graphique complète du flipper Gottlieb Target Alpha chez GPO SARL : caisse, fronton, pochoirs et backglass.",

@@ -177,8 +177,12 @@
   color: #fbbf24;
   box-shadow: none;
 }
-.filter-btn[data-filter="gaming"]:hover,
-.filter-btn[data-filter="gaming"]:focus {
+.filter-btn[data-filter="arcades"]:hover,
+.filter-btn[data-filter="arcades"]:focus,
+.filter-btn[data-filter="flipper"]:hover,
+.filter-btn[data-filter="flipper"]:focus,
+.filter-btn[data-filter="autres-jeux"]:hover,
+.filter-btn[data-filter="autres-jeux"]:focus {
   border-color: #22d3ee;
   color: #22d3ee;
   box-shadow: none;
@@ -237,7 +241,9 @@
   color: #fbbf24;
   box-shadow: none;
 }
-.filter-btn.active[data-filter="gaming"] {
+.filter-btn.active[data-filter="arcades"],
+.filter-btn.active[data-filter="flipper"],
+.filter-btn.active[data-filter="autres-jeux"] {
   border-color: #22d3ee;
   color: #22d3ee;
   box-shadow: none;
