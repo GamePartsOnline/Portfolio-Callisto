@@ -21,8 +21,8 @@
       "en": "Mentoring"
     },
     "services": {
-      "fr": "Services",
-      "en": "Services"
+      "fr": "Sites web",
+      "en": "Websites"
     },
     "aboutContact": {
       "fr": "À propos / Contact",
@@ -433,12 +433,12 @@
   },
   "servicesPage": {
     "title": {
-      "fr": "Services",
-      "en": "Services"
+      "fr": "Sites web",
+      "en": "Websites"
     },
     "lead": {
-      "fr": "Liens vers <strong>GPO SARL</strong> et <strong>Graph2Print</strong>.",
-      "en": "Links to <strong>GPO SARL</strong> and <strong>Graph2Print</strong>."
+      "fr": "Sites officiels (<strong>GPO SARL</strong>, <strong>Graph2Print</strong>, <strong>MockUp3D C3</strong>, <strong>Callisto Arts</strong>) et vitrines en ligne.",
+      "en": "Official websites (<strong>GPO SARL</strong>, <strong>Graph2Print</strong>, <strong>MockUp3D C3</strong>, <strong>Callisto Arts</strong>) and live showcases."
     },
     "gpoCaption": {
       "fr": "Flippers · arcade · événementiel",
@@ -459,6 +459,42 @@
     "g2pCta": {
       "fr": "graph2print.com →",
       "en": "graph2print.com →"
+    },
+    "mockup3dCaption": {
+      "fr": "Three.js · Studio 3D · BAT",
+      "en": "Three.js · 3D Studio · Print Proof"
+    },
+    "mockup3dDesc": {
+      "fr": "Studio et showroom 3D temps réel pour la personnalisation d'objets Graph2Print / GPO SARL.",
+      "en": "Real-time 3D product customization studio and showroom for Graph2Print / GPO SARL."
+    },
+    "callistoCaption": {
+      "fr": "Astro 5 · TypeScript · Portfolio",
+      "en": "Astro 5 · TypeScript · Portfolio"
+    },
+    "callistoDesc": {
+      "fr": "Portfolio artistique et vitrine professionnelle (galerie JSON, lecteur audio, bilingue FR/EN).",
+      "en": "Artistic portfolio and showcase (JSON gallery, audio player, bilingual FR/EN)."
+    },
+    "demosceneSiteDesc": {
+      "fr": "Site vitrine dédié à l'archive et à la culture demoscene (HTML5, CSS3, GitHub Pages).",
+      "en": "Showcase website dedicated to demoscene archive and culture (HTML5, CSS3, GitHub Pages)."
+    },
+    "canisSiteDesc": {
+      "fr": "Site vitrine responsive dédié aux services canins (HTML5, CSS3, GitHub Pages).",
+      "en": "Responsive showcase website dedicated to canine services (HTML5, CSS3, GitHub Pages)."
+    },
+    "radioDemosceneDesc": {
+      "fr": "Webradio et archive audio/visuelle demoscene avec lecteur streaming et mode tracker (TypeScript, Express, SQLite).",
+      "en": "Demoscene webradio and audio/visual archive with streaming player and tracker mode (TypeScript, Express, SQLite)."
+    },
+    "thpCta": {
+      "fr": "Voir le site →",
+      "en": "Visit website →"
+    },
+    "githubCta": {
+      "fr": "Voir sur GitHub →",
+      "en": "View on GitHub →"
     }
   },
   "lightbox": {
@@ -688,6 +724,66 @@
       "headline": {
         "fr": "D’environ 5&nbsp;s à ~1&nbsp;s sur un appel API type OpenAI",
         "en": "How I took an OpenAI-style API path from ~5s down to ~1s"
+      }
+    }
+  },
+  "githubProjects": {
+    "title": {
+      "fr": "Projets GitHub &amp; Open Source",
+      "en": "GitHub &amp; Open Source Projects"
+    },
+    "intro": {
+      "fr": "Sélection de dépôts publics sur GitHub : applications web, outils 3D temps réel, assistants IA et sites vitrines.",
+      "en": "Selection of public repositories on GitHub: web apps, real-time 3D tools, AI assistants, and showcase websites."
+    },
+    "repoCta": {
+      "fr": "Code GitHub →",
+      "en": "GitHub Repo →"
+    },
+    "demoCta": {
+      "fr": "Voir en ligne →",
+      "en": "Live Demo →"
+    },
+    "profileCta": {
+      "fr": "Voir tout le profil GitHub (@GamePartsOnline) →",
+      "en": "View full GitHub profile (@GamePartsOnline) →"
+    },
+    "items": {
+      "portfolioCallisto": {
+        "desc": {
+          "fr": "Portfolio artistique et vitrine professionnelle sous Astro 5 : galerie JSON, visionneuse avec liens cliquables, lecteur audio et interface bilingue FR/EN.",
+          "en": "Artistic portfolio and showcase built with Astro 5: JSON gallery, lightbox with clickable links, audio player, and bilingual FR/EN interface."
+        }
+      },
+      "mockup3d": {
+        "desc": {
+          "fr": "Studio et showroom 3D temps réel pour la personnalisation d'objets Graph2Print / GPO SARL : modes simplifié et expert, export BAT.",
+          "en": "Real-time 3D product customization studio and showroom for Graph2Print / GPO SARL: simplified and expert modes, print proof export."
+        }
+      },
+      "radioDemoscene": {
+        "desc": {
+          "fr": "Lecteur et interface web dédiée à la radio de la scène démo francophone.",
+          "en": "Web player and interface built for the French demoscene community radio."
+        }
+      },
+      "moodboardAi": {
+        "desc": {
+          "fr": "Assistant de direction artistique IA générant palettes chromatiques, typographies et variables CSS à partir d'un brief.",
+          "en": "AI art-direction assistant generating color palettes, typography pairings, and CSS variables from a brief."
+        }
+      },
+      "botDiscordGemini": {
+        "desc": {
+          "fr": "Bot Node.js connectant l'API Gemini via HTTP et publiant automatiquement sur Discord par webhook.",
+          "en": "Node.js bot connecting to the Gemini HTTP API and posting updates to Discord via webhooks."
+        }
+      },
+      "thpShowcases": {
+        "desc": {
+          "fr": "Sélection de landing pages et sites vitrines statiques déployés sur GitHub Pages (Demoscene Expert, Canis Expert, Orchids, Surfing Project).",
+          "en": "Selection of static landing pages and showcase websites deployed on GitHub Pages (Demoscene Expert, Canis Expert, Orchids, Surfing Project)."
+        }
       }
     }
   },

@@ -4,12 +4,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
 <BaseLayout
-  title="Services | Callisto Arts"
-  description="Services Callisto Arts : GPO SARL (flippers, bornes d'arcade, événementiel) et Graph2Print (PAO, identité visuelle, impression numérique)."
+  title="Sites web | Callisto Arts"
+  description="Sites web et projets en ligne : GPO SARL, Graph2Print, MockUp3D C3, Callisto Arts et dépôts GitHub publics."
   canonical="https://callistoarts.com/services.html"
   ogUrl="https://callistoarts.com/services.html"
-  ogTitle="Services | Callisto Arts"
-  ogDescription="GPO SARL (arcade, flippers, événementiel) et Graph2Print (PAO, identité visuelle et impression numérique)."
+  ogTitle="Sites web | Callisto Arts"
+  ogDescription="GPO SARL, Graph2Print, MockUp3D C3, Callisto Arts et réalisations web open source."
   ogImage="https://callistoarts.com/assets/images/services/gpo-logo.jpg"
   ogImageAlt="Logo GPO SARL, bornes d'arcade, flippers et événementiel"
   bodyClass="legal-page-body services-page-body"
@@ -18,9 +18,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 >
   <div class="container">
     <header class="legal-page-header services-page-header">
-      <h1 class="services-page-title" data-i18n="servicesPage.title">Services</h1>
+      <h1 class="services-page-title" data-i18n="servicesPage.title">Sites web</h1>
       <p class="legal-page-updated services-page-lead" data-i18n="servicesPage.lead">
-        Liens vers <strong>GPO SARL</strong> et <strong>Graph2Print</strong>.
+        Sites officiels (<strong>GPO SARL</strong>, <strong>Graph2Print</strong>, <strong>MockUp3D C3</strong>, <strong>Callisto Arts</strong>) et projets GitHub publics.
       </p>
     </header>
 
@@ -86,6 +86,155 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           </p>
           <span class="services-page-card-cta" data-i18n="servicesPage.g2pCta">
             graph2print.com →
+          </span>
+        </div>
+      </a>
+
+      <a
+        class="glass-card services-page-card"
+        href="https://mockup3d.gposarl.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        role="listitem"
+      >
+        <div class="services-page-card-media services-page-card-media--logo-only">
+          <div class="services-page-card-logo-wrap">
+            <img
+              class="services-page-card-logo"
+              src="/assets/images/services/mockup3d-logo.png"
+              alt="Logo MockUp3D C3"
+              width="1024"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <p class="services-page-card-tools-caption" data-i18n="servicesPage.mockup3dCaption">
+            Three.js · Studio 3D · BAT
+          </p>
+        </div>
+        <div class="services-page-card-body">
+          <h2 class="services-page-card-title">MockUp3D C3</h2>
+          <p class="services-page-card-desc" data-i18n="servicesPage.mockup3dDesc">
+            Studio et showroom 3D temps réel pour la personnalisation d'objets Graph2Print / GPO SARL.
+          </p>
+          <span class="services-page-card-cta">mockup3d.gposarl.com →</span>
+        </div>
+      </a>
+
+      <a
+        class="glass-card services-page-card"
+        href="https://callistoarts.com/"
+        role="listitem"
+      >
+        <div class="services-page-card-media services-page-card-media--logo-only">
+          <div class="services-page-card-logo-wrap">
+            <img
+              class="services-page-card-logo"
+              src="/assets/images/services/callistoarts-logo.png"
+              alt="Logo Callisto Arts"
+              width="1024"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <p class="services-page-card-tools-caption" data-i18n="servicesPage.callistoCaption">
+            Astro 5 · TypeScript · Portfolio
+          </p>
+        </div>
+        <div class="services-page-card-body">
+          <h2 class="services-page-card-title">Callisto Arts</h2>
+          <p class="services-page-card-desc" data-i18n="servicesPage.callistoDesc">
+            Portfolio artistique et vitrine professionnelle (galerie JSON, lecteur audio, bilingue FR/EN).
+          </p>
+          <span class="services-page-card-cta">callistoarts.com →</span>
+        </div>
+      </a>
+
+      <a
+        class="glass-card services-page-card"
+        href="https://gamepartsonline.github.io/THP_demoscene_expert/"
+        target="_blank"
+        rel="noopener noreferrer"
+        role="listitem"
+      >
+        <div class="services-page-card-media">
+          <img
+            class="services-page-card-cover"
+            src="/assets/images/services/thp-demoscene-preview.jpg"
+            alt="Aperçu du site Demoscene Archive"
+            width="800"
+            height="500"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="services-page-card-body">
+          <h2 class="services-page-card-title">Demoscene Archive</h2>
+          <p class="services-page-card-desc" data-i18n="servicesPage.demosceneSiteDesc">
+            Site vitrine dédié à l'archive et à la culture demoscene (HTML5, CSS3, GitHub Pages).
+          </p>
+          <span class="services-page-card-cta" data-i18n="servicesPage.thpCta">
+            Voir le site →
+          </span>
+        </div>
+      </a>
+
+      <a
+        class="glass-card services-page-card"
+        href="https://gamepartsonline.github.io/THP_canis_expert/"
+        target="_blank"
+        rel="noopener noreferrer"
+        role="listitem"
+      >
+        <div class="services-page-card-media">
+          <img
+            class="services-page-card-cover"
+            src="/assets/images/services/thp-canis-preview.jpg"
+            alt="Aperçu du site Canis Expert"
+            width="800"
+            height="500"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="services-page-card-body">
+          <h2 class="services-page-card-title">Canis Expert</h2>
+          <p class="services-page-card-desc" data-i18n="servicesPage.canisSiteDesc">
+            Site vitrine responsive dédié aux services canins (HTML5, CSS3, GitHub Pages).
+          </p>
+          <span class="services-page-card-cta" data-i18n="servicesPage.thpCta">
+            Voir le site →
+          </span>
+        </div>
+      </a>
+
+      <a
+        class="glass-card services-page-card"
+        href="https://github.com/GamePartsOnline/radio_demoscene.fr"
+        target="_blank"
+        rel="noopener noreferrer"
+        role="listitem"
+      >
+        <div class="services-page-card-media">
+          <img
+            class="services-page-card-cover"
+            src="/assets/images/services/radio-demoscene-preview.jpg"
+            alt="Aperçu de la webradio Radio Demoscene.fr"
+            width="800"
+            height="500"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="services-page-card-body">
+          <h2 class="services-page-card-title">Radio Demoscene.fr</h2>
+          <p class="services-page-card-desc" data-i18n="servicesPage.radioDemosceneDesc">
+            Webradio et archive audio/visuelle demoscene avec lecteur streaming et mode tracker (TypeScript, Express, SQLite).
+          </p>
+          <span class="services-page-card-cta" data-i18n="servicesPage.githubCta">
+            Voir sur GitHub →
           </span>
         </div>
       </a>
