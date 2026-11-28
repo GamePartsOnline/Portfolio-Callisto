@@ -188,12 +188,12 @@
         "en": "Full-stack &amp; generative AI"
       },
       "devDesc": {
-        "fr": "Spécialisation architecture full-stack et intégration d’IA générative.<br /> The Hacking Project (2026) : HTML, CSS, JavaScript, Ruby, Rust, développement assisté par IA…",
-        "en": "Specialization in full-stack architecture and generative AI integration.<br /> The Hacking Project (2026): HTML, CSS, JavaScript, Ruby, Rust, AI-assisted development…"
+        "fr": "Architecture web, API, applications temps réel et intégration d’IA générative.<br /> HTML, CSS, TypeScript, JavaScript, Rust, Node.js…",
+        "en": "Web architecture, APIs, real-time apps, and generative AI integration.<br /> HTML, CSS, TypeScript, JavaScript, Rust, Node.js…"
       },
       "devTag": {
-        "fr": "THP 2026",
-        "en": "THP 2026"
+        "fr": "GitHub",
+        "en": "GitHub"
       },
       "uxTitle": {
         "fr": "UI design / Design graphique",

@@ -9,7 +9,7 @@ The home page is a single scrolling document; the five anchors below are its rea
 ## Pages
 
 - [Home](https://callistoarts.com/): hero carousel, portfolio gallery, about, journey timeline and contact, on one page.
-- [About](https://callistoarts.com/#about): who Callisto is — digital drawing since 2011, demoscene since 2015, GPO SARL, AI prompting, full-stack training at The Hacking Project, UI design. Includes the software she works with.
+- [About](https://callistoarts.com/#about): who Callisto is — digital drawing since 2011, demoscene since 2015, GPO SARL, AI prompting, full-stack development, UI design. Includes the software she works with.
 - [Portfolio](https://callistoarts.com/#portfolio): 138 visible works, filterable by category, with a fullscreen zoom lightbox for images and videos.
 - [Journey](https://callistoarts.com/#journey): dated timeline of competition results, awards and certifications, newest first — from 2011 up to EVOKE 2026 and Shadow Party 2026.
 - [Mentoring](https://callistoarts.com/#teaching): intern mentoring at GPO SARL and knowledge sharing in graphic design, DTP, and digital culture.
@@ -37,7 +37,6 @@ Counts as of November 2026, from `assets/images/portfolio_images.json`.
 - [Behance — CallistoArtwork](https://www.behance.net/CallistoArtwork): Adobe portfolio — demos, paintover, pixel art, Inktober.
 - [Instagram](https://www.instagram.com/callisto_artwork/), [X](https://x.com/callistoarts), [Facebook](https://www.facebook.com/callistoarts).
 - [GPO SARL](https://gposarl.com/): the company site — repair, sale, rental and building of arcade machines.
-- [The Hacking Project](https://www.thehackingproject.org/): the full-stack programme she trained with.
 
 ## Optional
 
