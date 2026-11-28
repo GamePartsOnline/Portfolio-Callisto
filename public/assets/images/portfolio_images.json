@@ -121,7 +121,9 @@
     {
       "filename": "services/callistoarts-logo.png",
       "category": "web",
-      "extraCategories": ["branding"],
+      "extraCategories": [
+        "branding"
+      ],
       "title": "Callisto Arts — Site vitrine & Portfolio",
       "year": 2026,
       "description": "Conception UI et développement front-end (HTML5, CSS3, JavaScript vanilla, bilingue FR/EN, lecteur audio et visionneuse galerie) pour callistoarts.com. Vous êtes actuellement sur ce site.",
@@ -133,7 +135,9 @@
     {
       "filename": "services/pilote-logo.png",
       "category": "web",
-      "extraCategories": ["branding"],
+      "extraCategories": [
+        "branding"
+      ],
       "title": "Pilote — Application métier GPO SARL",
       "year": 2026,
       "description": "Interface web full-stack (React, TypeScript, Express, SQLite) conçue pour le pilotage des dossiers, interventions, tournées et catalogue GPO SARL.",
@@ -145,7 +149,9 @@
     {
       "filename": "services/mockup3d-logo.png",
       "category": "web",
-      "extraCategories": ["branding"],
+      "extraCategories": [
+        "branding"
+      ],
       "title": "MockUp3D C3 — Studio & Showroom 3D",
       "year": 2026,
       "description": "Application web de personnalisation 3D temps réel (Three.js, Node.js, Vite) conçue pour Graph2Print / GPO SARL : showroom interactif, studio simplifié/expert et export BAT. https://mockup3d.gposarl.com",
@@ -157,7 +163,9 @@
     {
       "filename": "services/g2p-logo-web.png",
       "category": "web",
-      "extraCategories": ["branding"],
+      "extraCategories": [
+        "branding"
+      ],
       "title": "Graph2Print — Site vitrine & E-commerce",
       "year": 2026,
       "description": "Site web officiel de Graph2Print (GPO SARL) : impression numérique, sublimation, signalétique, covering et personnalisation d'objets. https://graph2print.com"
@@ -165,7 +173,9 @@
     {
       "filename": "services/gpo-logo.jpg",
       "category": "web",
-      "extraCategories": ["branding"],
+      "extraCategories": [
+        "branding"
+      ],
       "title": "GPO SARL — Site officiel",
       "year": 2026,
       "description": "Site web officiel de GPO SARL : vente, location, réparation et restauration esthétique de flippers, bornes d'arcade et machines de loisirs. https://www.gposarl.com"
@@ -865,6 +875,24 @@
       "title": "Tortue02",
       "year": 2025,
       "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "Restauration/mars-god-of-war/mars-god-of-war-decor.jpg",
+      "category": "gaming",
+      "title": "Gottlieb Mars God of War : décors de plateau",
+      "year": 2024,
+      "description": "Vectorisation et préparation des tracés de découpe pour la restauration des décors du flipper Gottlieb Mars God of War chez GPO SARL."
+    },
+    {
+      "filename": "Restauration/dodge-city/dodge-city-presentation.jpg",
+      "category": "gaming",
+      "title": "Gottlieb Dodge City : décals & vectorisation",
+      "year": 2024,
+      "description": "Restauration graphique et vectorisation des pochoirs et décals de caisse et fronton du flipper Gottlieb Dodge City chez GPO SARL.",
+      "gallery": [
+        "Restauration/dodge-city/dodge-city-presentation.jpg",
+        "Restauration/dodge-city/dodge-city-vecto.jpg"
+      ]
     },
     {
       "filename": "logo/PixeLogic.png",
@@ -1657,6 +1685,20 @@
       "description": "Acrylic"
     },
     {
+      "filename": "Restauration/disco-fever/disco-fever-avant-apres.jpg",
+      "category": "gaming",
+      "title": "Williams Disco Fever : restauration décor avant/après",
+      "year": 2020,
+      "description": "Comparatif avant/après de la restauration et vectorisation d'un décor de plateau du flipper Williams Disco Fever chez GPO SARL."
+    },
+    {
+      "filename": "Restauration/pink-panther/pink-panther-plateau.jpg",
+      "category": "gaming",
+      "title": "Gottlieb Pink Panther : vectorisation du plateau",
+      "year": 2020,
+      "description": "Vectorisation complète haute précision du plateau du flipper Gottlieb Pink Panther chez GPO SARL."
+    },
+    {
       "filename": "graphics/a5a7a6102770431.5f3e17f224f83.jpg",
       "category": "graphics",
       "title": "Cité bleue sous la lune",
@@ -1700,6 +1742,13 @@
       "title": "shadow 2021 invitro (GBA : Flush)",
       "year": 2020,
       "description": "Graphics: Callisto.\n\nhttps://demozoo.org/productions/288268/"
+    },
+    {
+      "filename": "Restauration/panthera/panthera-caisse.jpg",
+      "category": "gaming",
+      "title": "Gottlieb Panthera : caisse & restauration",
+      "year": 2018,
+      "description": "Travail de restauration esthétique sur la caisse du flipper Gottlieb Panthera chez GPO SARL."
     },
     {
       "filename": "aquarelle/Latortue.jpg",
@@ -1993,6 +2042,13 @@
       ]
     },
     {
+      "filename": "Restauration/target-alpha/target-alpha-caisse.jpg",
+      "category": "gaming",
+      "title": "Gottlieb Target Alpha : caisse & fronton",
+      "year": 2017,
+      "description": "Relevé et restauration graphique de la caisse avant du flipper Gottlieb Target Alpha chez GPO SARL."
+    },
+    {
       "filename": "graphics/5f43.132281.jpg",
       "category": "graphics",
       "title": "The Mystic River by Callisto",
@@ -2047,5 +2103,6 @@
       "title": "Logo Callisto",
       "isLogo": true
     }
-  ]
+  ],
+  "total": 249
 }
