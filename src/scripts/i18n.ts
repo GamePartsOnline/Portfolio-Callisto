@@ -81,7 +81,6 @@ function updateDocumentTitleFromI18n(lang: LangCode): void {
   }
   if (
     document.body.classList.contains("legal-page-body") &&
-    !document.body.classList.contains("build-log-body") &&
     !document.body.classList.contains("services-page-body") &&
     !document.body.classList.contains("portfolio-page-body")
   ) {
@@ -90,12 +89,6 @@ function updateDocumentTitleFromI18n(lang: LangCode): void {
       document.title = leaf[lang]!;
     }
     return;
-  }
-  if (document.body.classList.contains("build-log-body")) {
-    const leaf = getI18nLeaf(i18nBundle, "meta.buildLogDocumentTitle");
-    if (leaf && typeof leaf[lang] === "string" && leaf[lang]) {
-      document.title = leaf[lang]!;
-    }
   }
 }
 

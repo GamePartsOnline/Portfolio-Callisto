@@ -15,7 +15,6 @@ The home page is a single scrolling document; the five anchors below are its rea
 - [Mentoring](https://callistoarts.com/#teaching): intern mentoring at GPO SARL and knowledge sharing in graphic design, DTP, and digital culture.
 - [Contact](https://callistoarts.com/#contact): email, phone and postal address of GPO SARL.
 - [Services](https://callistoarts.com/services.html): GPO SARL (arcade, events, cabinet rentals) and Graph2Print (DTP, sublimation, wood cutting, visual identity, catalogs, print).
-- [Build Log](https://callistoarts.com/build-log.html): public engineering journal. Each entry is a proof-of-work write-up — real constraint, what failed, what actually moved the project forward. Written in both languages inside the HTML.
 - [Legal notices](https://callistoarts.com/mentions-legales.html): publisher, host, intellectual property, GDPR and cookie policy.
 
 ## Portfolio categories

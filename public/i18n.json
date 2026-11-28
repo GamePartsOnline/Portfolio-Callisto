@@ -127,8 +127,8 @@
       "en": "Software"
     },
     "lead": {
-      "fr": "Envie d’en voir plus ou d’échanger ? <a href=\"#portfolio\">Portfolio</a> · <a href=\"services.html\">Services</a> · <a href=\"build-log.html\">Journal technique</a> · <a href=\"#contact\">Contact</a>",
-      "en": "Want to see more or start a conversation? <a href=\"#portfolio\">Portfolio</a> · <a href=\"services.html\">Services</a> · <a href=\"build-log.html\">Build Log</a> · <a href=\"#contact\">Contact</a>"
+      "fr": "Envie d’en voir plus ou d’échanger ? <a href=\"#portfolio\">Portfolio</a> · <a href=\"services.html\">Services</a> · <a href=\"#contact\">Contact</a>",
+      "en": "Want to see more or start a conversation? <a href=\"#portfolio\">Portfolio</a> · <a href=\"services.html\">Services</a> · <a href=\"#contact\">Contact</a>"
     },
     "card": {
       "drawingTitle": {

@@ -3,7 +3,7 @@ import "../../styles/footer.css";
 
 export interface Props {
   isHome?: boolean;
-  activeRoute?: "home" | "portfolio" | "services" | "build-log" | "mentions" | "404";
+  activeRoute?: "home" | "portfolio" | "services" | "mentions" | "404";
   hasCookieBanner?: boolean;
   i18n?: boolean;
 }
@@ -45,14 +45,6 @@ const prefix = isHome ? "" : "/index.html";
             data-i18n={i18n ? "nav.services" : undefined}
           >
             Services
-          </a>
-          <span aria-hidden="true"> · </span>
-          <a
-            href="/build-log.html"
-            aria-current={activeRoute === "build-log" ? "page" : undefined}
-            data-i18n={i18n ? "nav.buildLog" : undefined}
-          >
-            Journal technique
           </a>
           <span aria-hidden="true"> · </span>
           <a

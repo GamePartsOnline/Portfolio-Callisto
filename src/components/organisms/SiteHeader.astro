@@ -4,7 +4,7 @@ import LangSwitch from "../molecules/LangSwitch.astro";
 
 export interface Props {
   isHome?: boolean;
-  activeRoute?: "home" | "portfolio" | "services" | "build-log" | "mentions";
+  activeRoute?: "home" | "portfolio" | "services" | "mentions";
 }
 
 const { isHome = false, activeRoute = "home" } = Astro.props;
