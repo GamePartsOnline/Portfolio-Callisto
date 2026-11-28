@@ -2047,11 +2047,18 @@
       ]
     },
     {
-      "filename": "Restauration/target-alpha/target-alpha-caisse.jpg",
+      "filename": "Restauration/target-alpha/target-alpha-caisse-cote.jpg",
       "category": "gaming",
-      "title": "Gottlieb Target Alpha : caisse & fronton",
+      "title": "Gottlieb Target Alpha : caisse, fronton & vitre",
       "year": 2017,
-      "description": "Relevé et restauration graphique de la caisse avant du flipper Gottlieb Target Alpha chez GPO SARL."
+      "description": "Restauration graphique complète du flipper Gottlieb Target Alpha chez GPO SARL : caisse, fronton, pochoirs et backglass.",
+      "gallery": [
+        "Restauration/target-alpha/target-alpha-caisse-cote.jpg",
+        "Restauration/target-alpha/target-alpha-caisse.jpg",
+        "Restauration/target-alpha/target-alpha-fronton-avant.jpg",
+        "Restauration/target-alpha/target-alpha-fronton-cote.jpg",
+        "Restauration/target-alpha/target-alpha-backglass.jpg"
+      ]
     },
     {
       "filename": "graphics/5f43.132281.jpg",
