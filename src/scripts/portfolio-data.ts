@@ -15,6 +15,7 @@ export interface PortfolioCategory {
 export interface PortfolioImage {
   filename?: string;
   category?: string;
+  extraCategories?: string[];
   title?: string;
   year?: number | string;
   award?: string;
@@ -225,6 +226,13 @@ export function getCategoriesFromImages(data: PortfolioData): CategorySummary[] 
     const info = getPortfolioThumbInfo(img);
     if (!info) return;
     counts.set(info.category, (counts.get(info.category) || 0) + 1);
+    if (Array.isArray(img.extraCategories)) {
+      img.extraCategories.forEach((extra) => {
+        if (extra && extra !== info.category) {
+          counts.set(extra, (counts.get(extra) || 0) + 1);
+        }
+      });
+    }
   });
   return Array.from(counts.entries())
     .map(([id, count]) => ({

@@ -190,6 +190,38 @@ function fillLightboxStillImage(
   }
 }
 
+function renderDescriptionWithLinks(container: HTMLElement, text: string): void {
+  container.textContent = "";
+  const urlRegex = /(https?:\/\/[^\s<>"']+)/g;
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+  while ((match = urlRegex.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      container.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
+    }
+    let url = match[0];
+    let trailing = "";
+    while (url.length > 0 && /[.,;)\]]$/.test(url)) {
+      trailing = url.slice(-1) + trailing;
+      url = url.slice(0, -1);
+    }
+    const link = document.createElement("a");
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.className = "lightbox-link";
+    link.textContent = url;
+    container.appendChild(link);
+    if (trailing) {
+      container.appendChild(document.createTextNode(trailing));
+    }
+    lastIndex = urlRegex.lastIndex;
+  }
+  if (lastIndex < text.length) {
+    container.appendChild(document.createTextNode(text.slice(lastIndex)));
+  }
+}
+
 export function openLightbox(item: Element): void {
   const {
     lightbox,
@@ -300,7 +332,7 @@ export function openLightbox(item: Element): void {
     if (imageData?.description) {
       line = line ? `${line}\n\n${imageData.description}` : imageData.description;
     }
-    lightboxDescription.textContent = line;
+    renderDescriptionWithLinks(lightboxDescription, line);
   }
 
   if (lightbox) {

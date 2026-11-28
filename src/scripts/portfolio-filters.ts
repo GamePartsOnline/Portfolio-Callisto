@@ -31,9 +31,17 @@ export function applyPortfolioFilter(
 
   portfolioItems.forEach((item) => {
     const cat = (item.getAttribute("data-category") || "").toLowerCase();
+    const extraCats = (item.getAttribute("data-extra-categories") || "")
+      .toLowerCase()
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const cats = cat ? [cat, ...extraCats] : extraCats;
     const show =
       filter === "all" ||
-      (groupMatch ? groupMatch.cats.includes(cat) : cat === filter);
+      (groupMatch
+        ? cats.some((c) => groupMatch.cats.includes(c))
+        : cats.includes(filter));
     if (instant) {
       item.style.display = show ? "" : "none";
       item.style.opacity = "1";

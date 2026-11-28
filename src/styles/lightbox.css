@@ -243,6 +243,17 @@
   white-space: pre-line;
 }
 
+#lightbox-description .lightbox-link {
+  color: var(--neon-cyan, #00f2ff);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  word-break: break-word;
+}
+
+#lightbox-description .lightbox-link:hover {
+  color: #ffffff;
+}
+
 .lightbox--has-gallery .lightbox-stage,
 .lightbox--has-gallery .lightbox-content img {
   max-height: 66vh;

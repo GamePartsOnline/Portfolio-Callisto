@@ -31,6 +31,13 @@ function rebuildPortfolioFiltersFromDom(): void {
       const id = item.getAttribute("data-category");
       if (!id) return;
       counts.set(id, (counts.get(id) || 0) + 1);
+      const extras = (item.getAttribute("data-extra-categories") || "")
+        .split(",")
+        .map((s) => s.trim())
+        .filter((s) => s && s !== id);
+      extras.forEach((extra) => {
+        counts.set(extra, (counts.get(extra) || 0) + 1);
+      });
     });
     const names = getPortfolioCategoryNames();
     const list = Array.from(counts.entries())
@@ -83,6 +90,9 @@ export async function loadPortfolioImages(): Promise<void> {
       item.className = "portfolio-item glass-card";
       if (yid) item.classList.add("portfolio-item--video");
       item.setAttribute("data-category", category);
+      if (Array.isArray(image.extraCategories) && image.extraCategories.length > 0) {
+        item.setAttribute("data-extra-categories", image.extraCategories.join(","));
+      }
       item.setAttribute("tabindex", "0");
       item.setAttribute("role", "button");
       item.setAttribute("data-image-data", JSON.stringify(image));

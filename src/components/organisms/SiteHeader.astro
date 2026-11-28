@@ -55,6 +55,16 @@ const prefix = isHome ? "" : "/index.html";
       </li>
       <li>
         <a
+          href={`${prefix}#journey`}
+          class="nav-link"
+          title="Mon parcours"
+          data-i18n="nav.journey"
+        >
+          Mon parcours
+        </a>
+      </li>
+      <li>
+        <a
           href="/portfolio.html"
           class="nav-link"
           aria-current={activeRoute === "portfolio" ? "page" : undefined}

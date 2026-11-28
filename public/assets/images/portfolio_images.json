@@ -63,13 +63,6 @@
   ],
   "images": [
     {
-      "filename": "Vectorisation/cyberpin-playfield.jpg",
-      "category": "vectorisation",
-      "title": "Plateau de flipper Cyberpin (Vectorisation)",
-      "year": 2023,
-      "description": "Création et vectorisation complète du plateau de flipper original « Cyberpin » (GPO SARL / Callisto, 2023) sous Adobe Illustrator."
-    },
-    {
       "filename": "IA/a1b94f9e-21ca-44a2-a0d3-e9c1ea809d3c.webp",
       "category": "IA",
       "title": "Sauvage — Tigre encre (IA)",
@@ -82,54 +75,6 @@
       "title": "Demoscene Aquarelle (IA)",
       "year": 2026,
       "description": "Création IA générative style aquarelle et encre : ordinateurs rétro, disquettes, pyramides wireframe et lettrage Demoscene."
-    },
-    {
-      "filename": "Vectorisation/panda/474432905_18050537378126344_3398185095325139846_n.jpg",
-      "category": "vectorisation",
-      "title": "Vectorisation Panda (4 visuels)",
-      "year": 2025,
-      "description": "Série de vectorisations et déclinaisons graphiques Panda.",
-      "gallery": [
-        "Vectorisation/panda/474432905_18050537378126344_3398185095325139846_n.jpg",
-        "Vectorisation/panda/474459339_18050537369126344_1999359297022619063_n.jpg",
-        "Vectorisation/panda/475270084_18050537396126344_2603982446345407613_n.jpg",
-        "Vectorisation/panda/476175051_18050537360126344_6831585019507528888_n.jpg"
-      ]
-    },
-    {
-      "filename": "Vectorisation/480704197_673232095028048_8922947262722782192_n.jpg",
-      "category": "vectorisation",
-      "title": "Vectorisation & Tracés",
-      "year": 2025,
-      "description": "Travail de vectorisation haute précision sous Adobe Illustrator."
-    },
-    {
-      "filename": "Vectorisation/479852642_673232311694693_6474469961451489789_n.jpg",
-      "category": "vectorisation",
-      "title": "Vectorisation & Tracés",
-      "year": 2025,
-      "description": "Travail de vectorisation haute précision sous Adobe Illustrator."
-    },
-    {
-      "filename": "Carte de visite/475782769_663616269322964_385055638123914704_n.jpg",
-      "category": "branding",
-      "title": "Carte de visite — Création PAO",
-      "year": 2025,
-      "description": "Conception graphique et préparation prépresse de carte de visite."
-    },
-    {
-      "filename": "logo/Sans-titre---3.jpg",
-      "category": "branding",
-      "title": "Logo Callisto (monogramme)",
-      "year": 2024,
-      "description": "Logo monogramme géométrique noir et blanc de Callisto Arts."
-    },
-    {
-      "filename": "logo/PixeLogic.png",
-      "category": "branding",
-      "title": "Logo PixeLogic",
-      "year": 2024,
-      "description": "Création de logo vectoriel et identité visuelle pour PixeLogic."
     },
     {
       "filename": "IA/ede64fb5-dcf5-417c-9426-6a9fae4a2877.webp",
@@ -174,25 +119,56 @@
       "description": "Création IA générative fantasy : enchanteresse en robe pourpre entourée de créatures fantastiques et de magie cristalline."
     },
     {
-      "filename": "graphics/callistoarts-site.jpg",
+      "filename": "services/callistoarts-logo.png",
       "category": "web",
+      "extraCategories": ["branding"],
       "title": "Callisto Arts — Site vitrine & Portfolio",
       "year": 2026,
-      "description": "Conception UI et développement front-end (HTML5, CSS3, JavaScript vanilla, bilingue FR/EN, lecteur audio et visionneuse galerie) pour callistoarts.com."
+      "description": "Conception UI et développement front-end (HTML5, CSS3, JavaScript vanilla, bilingue FR/EN, lecteur audio et visionneuse galerie) pour callistoarts.com. Vous êtes actuellement sur ce site.",
+      "gallery": [
+        "services/callistoarts-logo.png",
+        "graphics/callistoarts-site.jpg"
+      ]
     },
     {
-      "filename": "graphics/pilote-gpo-app.jpg",
+      "filename": "services/pilote-logo.png",
       "category": "web",
+      "extraCategories": ["branding"],
       "title": "Pilote — Application métier GPO SARL",
       "year": 2026,
-      "description": "Interface web full-stack (React, TypeScript, Express, SQLite) conçue pour le pilotage des dossiers, interventions, tournées et catalogue GPO SARL."
+      "description": "Interface web full-stack (React, TypeScript, Express, SQLite) conçue pour le pilotage des dossiers, interventions, tournées et catalogue GPO SARL.",
+      "gallery": [
+        "services/pilote-logo.png",
+        "graphics/pilote-gpo-app.jpg"
+      ]
     },
     {
-      "filename": "graphics/mockup3d-showroom.jpg",
+      "filename": "services/mockup3d-logo.png",
       "category": "web",
+      "extraCategories": ["branding"],
       "title": "MockUp3D C3 — Studio & Showroom 3D",
       "year": 2026,
-      "description": "Application web de personnalisation 3D temps réel (Three.js, Node.js, Vite) conçue pour Graph2Print / GPO SARL : showroom interactif, studio simplifié/expert et export BAT. https://mockup3d.gposarl.com"
+      "description": "Application web de personnalisation 3D temps réel (Three.js, Node.js, Vite) conçue pour Graph2Print / GPO SARL : showroom interactif, studio simplifié/expert et export BAT. https://mockup3d.gposarl.com",
+      "gallery": [
+        "services/mockup3d-logo.png",
+        "graphics/mockup3d-showroom.jpg"
+      ]
+    },
+    {
+      "filename": "services/g2p-logo-web.png",
+      "category": "web",
+      "extraCategories": ["branding"],
+      "title": "Graph2Print — Site vitrine & E-commerce",
+      "year": 2026,
+      "description": "Site web officiel de Graph2Print (GPO SARL) : impression numérique, sublimation, signalétique, covering et personnalisation d'objets. https://graph2print.com"
+    },
+    {
+      "filename": "services/gpo-logo.jpg",
+      "category": "web",
+      "extraCategories": ["branding"],
+      "title": "GPO SARL — Site officiel",
+      "year": 2026,
+      "description": "Site web officiel de GPO SARL : vente, location, réparation et restauration esthétique de flippers, bornes d'arcade et machines de loisirs. https://www.gposarl.com"
     },
     {
       "filename": "IA/digital/33311e97-6ecf-40d5-a850-a9d2bb54d2d8.webp",
@@ -291,6 +267,74 @@
       "description": "by Callisto\n\nReleased 9 January 2026."
     },
     {
+      "filename": "Restauration/arcade-orbituary/orbituary-01.jpg",
+      "category": "gaming",
+      "title": "Borne d'arcade Orbituary (PM)",
+      "year": 2026,
+      "description": "Conception graphique complète d'une borne d'arcade sur mesure GPO SARL (côtés, façade et marquee) sur le thème Orbituary. Nouveau catalogue arcade (Calaméo) : https://www.calameo.com/read/0074041203420c02259f4",
+      "gallery": [
+        "Restauration/arcade-orbituary/orbituary-01.jpg",
+        "Restauration/arcade-orbituary/orbituary-02.jpg"
+      ]
+    },
+    {
+      "filename": "Restauration/arcade-retro80-pm31/retro80-pm31-01.jpg",
+      "category": "gaming",
+      "title": "Borne d'arcade Rétro 80",
+      "year": "2025-2026",
+      "description": "Habillage graphique complet de bornes d'arcade GPO SARL dans un style néon années 80 (versions petit modèle PM31 et grand modèle GM). Portfolio historique bornes d'arcade (Calaméo) : https://www.calameo.com/read/0067724385f999c7cebbb",
+      "gallery": [
+        "Restauration/arcade-retro80-pm31/retro80-pm31-01.jpg",
+        "Restauration/arcade-retro80-gm/retro80-gm-02.jpg"
+      ]
+    },
+    {
+      "filename": "Restauration/bronco/bronco-vecto-1-p1.jpg",
+      "category": "gaming",
+      "title": "Gottlieb Bronco : restauration & vectorisation",
+      "year": 2026,
+      "description": "Restauration complète avant/après et vectorisation du flipper Gottlieb Bronco chez GPO SARL (pochoirs, caisse, fronton et palette graphique).",
+      "gallery": [
+        "Restauration/bronco/bronco-vecto-1-p1.jpg",
+        "Restauration/bronco/bronco-caisse-avant.jpg",
+        "Restauration/bronco/bronco-fronton-gauche.jpg"
+      ]
+    },
+    {
+      "filename": "Vectorisation/panda/474432905_18050537378126344_3398185095325139846_n.jpg",
+      "category": "vectorisation",
+      "title": "Vectorisation Panda (4 visuels)",
+      "year": 2025,
+      "description": "Série de vectorisations et déclinaisons graphiques Panda.",
+      "gallery": [
+        "Vectorisation/panda/474432905_18050537378126344_3398185095325139846_n.jpg",
+        "Vectorisation/panda/474459339_18050537369126344_1999359297022619063_n.jpg",
+        "Vectorisation/panda/475270084_18050537396126344_2603982446345407613_n.jpg",
+        "Vectorisation/panda/476175051_18050537360126344_6831585019507528888_n.jpg"
+      ]
+    },
+    {
+      "filename": "Vectorisation/480704197_673232095028048_8922947262722782192_n.jpg",
+      "category": "vectorisation",
+      "title": "Vectorisation & Tracés",
+      "year": 2025,
+      "description": "Travail de vectorisation haute précision sous Adobe Illustrator."
+    },
+    {
+      "filename": "Vectorisation/479852642_673232311694693_6474469961451489789_n.jpg",
+      "category": "vectorisation",
+      "title": "Vectorisation & Tracés",
+      "year": 2025,
+      "description": "Travail de vectorisation haute précision sous Adobe Illustrator."
+    },
+    {
+      "filename": "Carte de visite/475782769_663616269322964_385055638123914704_n.jpg",
+      "category": "branding",
+      "title": "Carte de visite — Création PAO",
+      "year": 2025,
+      "description": "Conception graphique et préparation prépresse de carte de visite."
+    },
+    {
       "filename": "graphics/Callisto_Pascals-lemur-leap_step-finale-2048x1152.jpg",
       "category": "graphics",
       "title": "Pascal's Lemur Leap",
@@ -382,6 +426,454 @@
       "description": "Video — by Callisto, Captain Spinal & Marex.\n\nReleased 5 July 2025.\n\nhttps://demozoo.org/productions/374518/"
     },
     {
+      "filename": "photo/Paysage/482019853_688526740165250_8122463043684283459_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/482032212_688526736831917_1143089663889746076_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/482054004_688526803498577_2898125545920298921_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/482056725_688526976831893_5382869842488663122_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/483487209_688574503493807_7840711137042846121_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/483972034_688526630165261_2261176184989331772_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/484088810_688526640165260_9080244355930817348_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Divers/485602070_18054867713126344_3386151316806610635_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Divers/485734560_18054995090126344_1192910441150732460_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Divers/486420416_18054995294126344_9141010968131170126_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/488309214_18056082086126344_7981600843182492516_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/488467002_18056082023126344_3914468091715217384_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Divers/488828736_18056092163126344_4911881033162376955_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/491443614_18057814469126344_3518025937793565805_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/491443708_18058674677126344_4800058873949668054_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/491449243_18058688522126344_950162285219595006_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/491518356_18057631442126344_3618738931466666521_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/494912489_18058689197126344_7638102555651124210_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Animaux/495670596_18059142347126344_308790768998707118_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/495951057_18059142524126344_7669032868786132918_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/496256516_18059046026126344_4814726131770256100_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/496399128_18059045582126344_5078585414893666136_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/496845559_18059117381126344_7347231958314315352_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/496932626_18059117684126344_6389581776049899679_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/499570651_18060353810126344_2080264522883161511_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Divers/500087513_18060668663126344_3576830413427932175_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/500233727_18060668591126344_5628939756940742701_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Divers/520746555_18065847545126344_5061343743933623525_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/530076666_18068026571126344_7498400725565921165_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/530656948_18068082611126344_6443361634255895195_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Divers/531375267_18068084777126344_2323591605744997558_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Animaux/531874559_18068082674126344_17930065010995020_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Gaming/534177784_18068733005126344_6218929665575870724_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/560395978_18073551674126344_4375060704171982700_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/566052962_18075435836126344_7585780812169918031_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Fleurs/573211676_18076993700126344_3269863045795914086_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/581393670_18078158600126344_8801801835042263473_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/632116325_18086749742126344_3956263624993906089_n.jpg",
+      "category": "photo",
+      "title": "Photographie",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/Branches_congelées.jpg",
+      "category": "photo",
+      "title": "Branches congelées",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/Figée_dans_le_marbre_toile_toile.jpg",
+      "category": "photo",
+      "title": "Figée dans le marbre toile toile",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/arbre_eolienne.jpg",
+      "category": "photo",
+      "title": "Arbre eolienne",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Gaming/bistror.jpg",
+      "category": "photo",
+      "title": "Bistror",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/corse02.jpg",
+      "category": "photo",
+      "title": "Corse02",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/corse09.jpg",
+      "category": "photo",
+      "title": "Corse09",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/corse10.jpg",
+      "category": "photo",
+      "title": "Corse10",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/corse11.jpg",
+      "category": "photo",
+      "title": "Corse11",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Animaux/empreintes.jpg",
+      "category": "photo",
+      "title": "Empreintes",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/escalier.jpg",
+      "category": "photo",
+      "title": "Escalier",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/grille.jpg",
+      "category": "photo",
+      "title": "Grille",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Animaux/lesptitesoies.jpg",
+      "category": "photo",
+      "title": "Lesptitesoies",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/moi.jpg",
+      "category": "photo",
+      "title": "Moi",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Fleurs/palmier.jpg",
+      "category": "photo",
+      "title": "Palmier",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Animaux/pandaroux.jpg",
+      "category": "photo",
+      "title": "Pandaroux",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Animaux/pantin.jpg",
+      "category": "photo",
+      "title": "Pantin",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Fleurs/pissenlit.jpg",
+      "category": "photo",
+      "title": "Pissenlit",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/poissons.jpg",
+      "category": "photo",
+      "title": "Poissons",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Animaux/quand_leau_se_retire.jpg",
+      "category": "photo",
+      "title": "Quand leau se retire",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Paysage/reflet.jpg",
+      "category": "photo",
+      "title": "Reflet",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/silo.jpg",
+      "category": "photo",
+      "title": "Silo",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Architecture/tableauX.jpg",
+      "category": "photo",
+      "title": "Tableaux",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Divers/ton_ami_pierre.jpg",
+      "category": "photo",
+      "title": "Ton ami pierre",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Animaux/tortue.jpg",
+      "category": "photo",
+      "title": "Tortue",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "photo/Animaux/tortue02.jpg",
+      "category": "photo",
+      "title": "Tortue02",
+      "year": 2025,
+      "description": "Photographie par Callisto."
+    },
+    {
+      "filename": "logo/PixeLogic.png",
+      "category": "branding",
+      "title": "Logo PixeLogic",
+      "year": 2024,
+      "description": "Création de logo vectoriel et identité visuelle pour PixeLogic."
+    },
+    {
       "filename": "graphics/Chromatic.jpg",
       "category": "graphics",
       "title": "Chromatic resonance",
@@ -471,6 +963,29 @@
       "year": 2024
     },
     {
+      "filename": "Restauration/king-of-steel/wms-king-of-steel-01.jpg",
+      "category": "gaming",
+      "title": "Williams King of Steel : restauration & vectorisation",
+      "year": 2024,
+      "description": "Restauration esthétique et vectorisation complète du flipper Williams King of Steel chez GPO SARL : retouche plateau, décals et préparation impression.",
+      "gallery": [
+        "Restauration/king-of-steel/wms-king-of-steel-01.jpg",
+        "Restauration/king-of-steel/wms-king-of-steel-02.jpg",
+        "Restauration/king-of-steel/wms-king-of-steel-03.jpg",
+        "Restauration/king-of-steel/wms-king-of-steel-04.jpg",
+        "Restauration/king-of-steel/wms-king-of-steel-05.jpg",
+        "Restauration/king-of-steel/wms-king-of-steel-06.jpg",
+        "Restauration/king-of-steel/wms-king-of-steel-07.jpg"
+      ]
+    },
+    {
+      "filename": "Vectorisation/cyberpin-playfield.jpg",
+      "category": "vectorisation",
+      "title": "Plateau de flipper Cyberpin (Vectorisation)",
+      "year": 2023,
+      "description": "Création et vectorisation complète du plateau de flipper original « Cyberpin » (GPO SARL / Callisto, 2023) sous Adobe Illustrator."
+    },
+    {
       "filename": "IA/cef16b185674661.6567aca5158d6.png",
       "category": "IA",
       "title": "Les brumes de l'infini",
@@ -522,7 +1037,7 @@
       "category": "branding",
       "title": "Melio Pet Sitter : identité visuelle & logo",
       "year": 2023,
-      "description": "Création complète d'identité visuelle : esquisses crayon, déclinaisons NB/couleur, palette chromatique, carte de visite, carte de fidélité, flyer et mises en situation (mockups).",
+      "description": "Création complète d'identité visuelle : esquisses crayon, déclinaisons NB/couleur, palette chromatique, carte de visite, carte de fidélité, flyer et mises en situation (mockups). Dossier complet (Calaméo) : https://www.calameo.com/read/0067724384bbbb8949cc2",
       "gallery": [
         "logo_doc/Melio/a8cba3169577545.644f8b6e2f744.webp",
         "logo_doc/Melio/539829169577545.644f8b6e3048a.webp",
@@ -1451,6 +1966,33 @@
       "description": "by Callisto\n\nReleased 1 April 2018.\n\nhttps://demozoo.org/graphics/185488/"
     },
     {
+      "filename": "Restauration/star-trek-tng/stng-caisse-avant.jpg",
+      "category": "gaming",
+      "title": "Williams Star Trek TNG : décals de caisse",
+      "year": 2018,
+      "description": "Création et restauration des décals de caisse du flipper Williams Star Trek The Next Generation chez GPO SARL.",
+      "gallery": [
+        "Restauration/star-trek-tng/stng-caisse-avant.jpg",
+        "Restauration/star-trek-tng/stng-caisse-droite.jpg",
+        "Restauration/star-trek-tng/stng-front-6-2.jpg",
+        "Restauration/star-trek-tng/stng-caisse-bas.jpg"
+      ]
+    },
+    {
+      "filename": "Restauration/diamond-lady/diamond-lady-caisse-avant.jpg",
+      "category": "gaming",
+      "title": "Gottlieb Diamond Lady : restauration plateau & caisse",
+      "year": 2018,
+      "description": "Restauration esthétique du plateau, des décors et de la caisse du flipper Gottlieb Diamond Lady chez GPO SARL.",
+      "gallery": [
+        "Restauration/diamond-lady/diamond-lady-caisse-avant.jpg",
+        "Restauration/diamond-lady/diamond-lady-plateau.jpg",
+        "Restauration/diamond-lady/diamond-lady-reprise.jpg",
+        "Restauration/diamond-lady/diamond-lady-avancement.jpg",
+        "Restauration/diamond-lady/diamond-lady-carte-jackpot.jpg"
+      ]
+    },
+    {
       "filename": "graphics/5f43.132281.jpg",
       "category": "graphics",
       "title": "The Mystic River by Callisto",
@@ -1504,447 +2046,6 @@
       "category": "logo",
       "title": "Logo Callisto",
       "isLogo": true
-    },
-    {
-      "filename": "photo/Paysage/482019853_688526740165250_8122463043684283459_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/482032212_688526736831917_1143089663889746076_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/482054004_688526803498577_2898125545920298921_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/482056725_688526976831893_5382869842488663122_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/483487209_688574503493807_7840711137042846121_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/483972034_688526630165261_2261176184989331772_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/484088810_688526640165260_9080244355930817348_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Divers/485602070_18054867713126344_3386151316806610635_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Divers/485734560_18054995090126344_1192910441150732460_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Divers/486420416_18054995294126344_9141010968131170126_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/488309214_18056082086126344_7981600843182492516_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/488467002_18056082023126344_3914468091715217384_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Divers/488828736_18056092163126344_4911881033162376955_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/491443614_18057814469126344_3518025937793565805_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/491443708_18058674677126344_4800058873949668054_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/491449243_18058688522126344_950162285219595006_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/491518356_18057631442126344_3618738931466666521_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/494912489_18058689197126344_7638102555651124210_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Animaux/495670596_18059142347126344_308790768998707118_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/495951057_18059142524126344_7669032868786132918_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/496256516_18059046026126344_4814726131770256100_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/496399128_18059045582126344_5078585414893666136_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/496845559_18059117381126344_7347231958314315352_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/496932626_18059117684126344_6389581776049899679_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/499570651_18060353810126344_2080264522883161511_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Divers/500087513_18060668663126344_3576830413427932175_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/500233727_18060668591126344_5628939756940742701_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Divers/520746555_18065847545126344_5061343743933623525_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/530076666_18068026571126344_7498400725565921165_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/530656948_18068082611126344_6443361634255895195_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Divers/531375267_18068084777126344_2323591605744997558_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Animaux/531874559_18068082674126344_17930065010995020_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Gaming/534177784_18068733005126344_6218929665575870724_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/560395978_18073551674126344_4375060704171982700_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/566052962_18075435836126344_7585780812169918031_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Fleurs/573211676_18076993700126344_3269863045795914086_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/581393670_18078158600126344_8801801835042263473_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/632116325_18086749742126344_3956263624993906089_n.jpg",
-      "category": "photo",
-      "title": "Photographie",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/Branches_congelées.jpg",
-      "category": "photo",
-      "title": "Branches congelées",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/Figée_dans_le_marbre_toile_toile.jpg",
-      "category": "photo",
-      "title": "Figée dans le marbre toile toile",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/arbre_eolienne.jpg",
-      "category": "photo",
-      "title": "Arbre eolienne",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Gaming/bistror.jpg",
-      "category": "photo",
-      "title": "Bistror",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/corse02.jpg",
-      "category": "photo",
-      "title": "Corse02",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/corse09.jpg",
-      "category": "photo",
-      "title": "Corse09",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/corse10.jpg",
-      "category": "photo",
-      "title": "Corse10",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/corse11.jpg",
-      "category": "photo",
-      "title": "Corse11",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Animaux/empreintes.jpg",
-      "category": "photo",
-      "title": "Empreintes",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/escalier.jpg",
-      "category": "photo",
-      "title": "Escalier",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/grille.jpg",
-      "category": "photo",
-      "title": "Grille",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Animaux/lesptitesoies.jpg",
-      "category": "photo",
-      "title": "Lesptitesoies",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/moi.jpg",
-      "category": "photo",
-      "title": "Moi",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Fleurs/palmier.jpg",
-      "category": "photo",
-      "title": "Palmier",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Animaux/pandaroux.jpg",
-      "category": "photo",
-      "title": "Pandaroux",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Animaux/pantin.jpg",
-      "category": "photo",
-      "title": "Pantin",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Fleurs/pissenlit.jpg",
-      "category": "photo",
-      "title": "Pissenlit",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/poissons.jpg",
-      "category": "photo",
-      "title": "Poissons",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Animaux/quand_leau_se_retire.jpg",
-      "category": "photo",
-      "title": "Quand leau se retire",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Paysage/reflet.jpg",
-      "category": "photo",
-      "title": "Reflet",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/silo.jpg",
-      "category": "photo",
-      "title": "Silo",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Architecture/tableauX.jpg",
-      "category": "photo",
-      "title": "Tableaux",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Divers/ton_ami_pierre.jpg",
-      "category": "photo",
-      "title": "Ton ami pierre",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Animaux/tortue.jpg",
-      "category": "photo",
-      "title": "Tortue",
-      "year": 2025,
-      "description": "Photographie par Callisto."
-    },
-    {
-      "filename": "photo/Animaux/tortue02.jpg",
-      "category": "photo",
-      "title": "Tortue02",
-      "year": 2025,
-      "description": "Photographie par Callisto."
     }
   ]
 }
