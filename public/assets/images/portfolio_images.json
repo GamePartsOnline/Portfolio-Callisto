@@ -71,6 +71,16 @@
   ],
   "images": [
     {
+      "category": "animation",
+      "youtubeId": "hijYzs5V95g",
+      "videoUrl": "https://www.youtube.com/watch?v=hijYzs5V95g",
+      "localWebm": true,
+      "title": "Evolution — The official RSync 2027 invitation",
+      "year": 2026,
+      "award": "2nd at Inércia 2026 (Combined Demo) — RBBS",
+      "description": "by Royal Belgian Beer Squadron (RBBS) — Released at Inércia 2026 (Almada, Portugal, December 2026), 2nd place in the Combined Demo competition.\nOfficial invitation for RSync 2027 (8–9 January 2027, Het Depot, Leuven, Belgium)."
+    },
+    {
       "filename": "IA/a1b94f9e-21ca-44a2-a0d3-e9c1ea809d3c.webp",
       "category": "IA",
       "title": "Sauvage — Tigre encre (IA)",
@@ -316,6 +326,22 @@
         "Restauration/bronco/bronco-vecto-1-p1.jpg",
         "Restauration/bronco/bronco-caisse-avant.jpg",
         "Restauration/bronco/bronco-fronton-gauche.jpg"
+      ]
+    },
+    {
+      "filename": "Restauration/contest/contest-01-base.jpg",
+      "category": "flipper",
+      "title": "Gottlieb Contest : décors & stickers",
+      "year": 2026,
+      "description": "Création et préparation PAO des décors de plateau et stickers de cibles pour le flipper Gottlieb Contest chez GPO SARL (novembre 2026).",
+      "gallery": [
+        "Restauration/contest/contest-01-base.jpg",
+        "Restauration/contest/contest-02-decors-stickers.jpg",
+        "Restauration/contest/contest-03-capron-01.jpg",
+        "Restauration/contest/contest-04-capron-02.jpg",
+        "Restauration/contest/contest-05-capron-03.jpg",
+        "Restauration/contest/contest-06-decor04.jpg",
+        "Restauration/contest/contest-07-decor05.jpg"
       ]
     },
     {
@@ -2135,5 +2161,5 @@
       "isLogo": true
     }
   ],
-  "total": 249
+  "total": 250
 }
