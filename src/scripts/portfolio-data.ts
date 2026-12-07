@@ -48,7 +48,7 @@ export interface CategorySummary {
 }
 
 export const DEFAULT_PORTFOLIO_FILTER = "all";
-const PORTFOLIO_JSON_URL = "/assets/images/portfolio_images.json?v=13";
+const PORTFOLIO_JSON_URL = "/assets/images/portfolio_images.json?v=14";
 
 export const PORTFOLIO_FILTER_GROUPS: FilterGroupDef[] = [
   {

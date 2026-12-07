@@ -8,7 +8,7 @@ interface I18nLeaf {
 }
 
 const I18N_STORAGE_KEY = "callisto-lang";
-const I18N_JSON_URL = "/i18n.json?v=6";
+const I18N_JSON_URL = "/i18n.json?v=7";
 
 let i18nBundle: Record<string, unknown> | null = null;
 const i18nFrSnapshots = new WeakMap<Element, string>();
