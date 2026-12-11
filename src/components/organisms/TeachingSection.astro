@@ -1,5 +1,8 @@
 ---
 import SectionTitle from "../atoms/SectionTitle.astro";
+import { testimonials } from "../../data/testimonials";
+
+const visibleTestimonials = testimonials.filter((item) => item.approved);
 ---
 
 <section id="teaching" class="teaching section" aria-labelledby="teaching-title">
@@ -49,6 +52,37 @@ import SectionTitle from "../atoms/SectionTitle.astro";
           <span class="about-card-tag" data-i18n="teaching.card3Tag">Transmission</span>
         </article>
       </div>
+
+      {visibleTestimonials.length > 0 && (
+        <div class="teaching-testimonials" aria-labelledby="teaching-testimonials-title">
+          <h3 id="teaching-testimonials-title" class="teaching-testimonials-title" data-i18n="teaching.testimonialsTitle">
+            Retours de stagiaires
+          </h3>
+          <div class="teaching-testimonials-grid">
+            {visibleTestimonials.map((item) => (
+              <blockquote class="teaching-testimonial-card glass-card">
+                <p
+                  class="teaching-testimonial-quote"
+                  data-lang-fr={item.quoteFr}
+                  data-lang-en={item.quoteEn}
+                >
+                  {item.quoteFr}
+                </p>
+                <footer class="teaching-testimonial-footer">
+                  <strong class="teaching-testimonial-author">{item.author}</strong>
+                  <cite
+                    class="teaching-testimonial-context"
+                    data-lang-fr={item.contextFr}
+                    data-lang-en={item.contextEn}
+                  >
+                    {item.contextFr}
+                  </cite>
+                </footer>
+              </blockquote>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   </div>
 </section>

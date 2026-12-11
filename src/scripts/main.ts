@@ -10,7 +10,7 @@ import { loadContentJson } from "./content-loader";
 import { initCookieConsent } from "./cookie-consent";
 import { initDemosceneEasterEgg } from "./easter-egg";
 import { buildHeroSlidesFromPortfolio, initHeroScrollButton, initHeroSlide } from "./hero-carousel";
-import { initI18nApplyStoredLanguage, onI18nLanguageChange } from "./i18n";
+import { getStoredLang, initI18nApplyStoredLanguage, onI18nLanguageChange, type LangCode } from "./i18n";
 import { initLightboxControls } from "./lightbox";
 import { initJourneyControls } from "./journey-controls";
 import { initMusicPlayers } from "./music-player";
@@ -28,9 +28,19 @@ function scheduleIdle(fn: () => void, timeout: number, fallbackDelay: number): v
   }
 }
 
+function syncInlineLangElements(lang: LangCode): void {
+  document.querySelectorAll<HTMLElement>("[data-lang-fr][data-lang-en]").forEach((el) => {
+    const text = lang === "en" ? el.dataset.langEn : el.dataset.langFr;
+    if (typeof text === "string") {
+      el.textContent = text;
+    }
+  });
+}
+
 export async function bootSite(): Promise<void> {
-  onI18nLanguageChange(() => {
+  onI18nLanguageChange((lang) => {
     refreshPortfolioFilterLabels();
+    syncInlineLangElements(lang);
   });
 
   initNavigation();
@@ -48,6 +58,7 @@ export async function bootSite(): Promise<void> {
   initDemosceneEasterEgg();
 
   await initI18nApplyStoredLanguage();
+  syncInlineLangElements(getStoredLang());
 
   const needsPortfolioData =
     Boolean(document.getElementById("heroSlides")) ||
