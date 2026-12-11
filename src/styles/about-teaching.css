@@ -68,36 +68,37 @@
   flex-direction: column;
   justify-content: space-between;
   gap: 16px;
+  background: rgba(13, 21, 32, 0.78);
 }
 
 .teaching-testimonial-quote {
   margin: 0;
-  font-family: "Lora", serif;
-  font-style: italic;
-  font-size: 0.98rem;
-  line-height: 1.7;
-  color: rgba(214, 228, 240, 0.92);
+  font-family: "Inter", system-ui, sans-serif;
+  font-style: normal;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: #f1f5f9;
 }
 
 .teaching-testimonial-footer {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  border-top: 1px solid rgba(0, 255, 224, 0.16);
+  border-top: 1px solid rgba(0, 255, 224, 0.22);
   padding-top: 12px;
 }
 
 .teaching-testimonial-author {
   font-family: "Share Tech Mono", monospace;
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   letter-spacing: 0.08em;
   color: var(--color-brand-neon);
 }
 
 .teaching-testimonial-context {
   font-style: normal;
-  font-size: 0.78rem;
-  color: var(--color-text-tertiary, #c4c4c4);
+  font-size: 0.82rem;
+  color: #cbd5e1;
 }
 
 
