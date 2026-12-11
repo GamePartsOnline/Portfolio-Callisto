@@ -4,20 +4,47 @@ export interface Props {
   tag: string;
   tagI18n: string;
   variant?: "default" | "prize" | "prize-cert" | "cert";
+  categories?: string;
+  older?: boolean;
   alignRight?: boolean;
 }
 
-const { year, tag, tagI18n, variant = "default", alignRight = false } = Astro.props;
+const {
+  year,
+  tag,
+  tagI18n,
+  variant = "default",
+  categories,
+  older = false,
+  alignRight = false,
+} = Astro.props;
+
+const resolvedCategories =
+  categories ??
+  (variant === "prize-cert"
+    ? "prize cert"
+    : variant === "prize"
+      ? "prize"
+      : variant === "cert"
+        ? "cert"
+        : "event");
 
 const classes = [
   "journey-tl-item",
   (variant === "prize" || variant === "prize-cert") && "journey-prize",
   (variant === "cert" || variant === "prize-cert") && "journey-certificate",
   alignRight && "journey-right",
+  older && "journey-older-item",
 ];
 ---
 
-<div class:list={classes} role="listitem">
+<div
+  class:list={classes}
+  role="listitem"
+  data-journey-categories={resolvedCategories}
+  data-journey-older={older ? "true" : undefined}
+  hidden={older ? true : undefined}
+>
   <article class="journey-tl-card">
     <div class="journey-tl-year">{year}</div>
     <span class="journey-tl-tag" data-i18n={tagI18n}>{tag}</span>

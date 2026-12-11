@@ -12,6 +12,7 @@ import { initDemosceneEasterEgg } from "./easter-egg";
 import { buildHeroSlidesFromPortfolio, initHeroScrollButton, initHeroSlide } from "./hero-carousel";
 import { initI18nApplyStoredLanguage, onI18nLanguageChange } from "./i18n";
 import { initLightboxControls } from "./lightbox";
+import { initJourneyControls } from "./journey-controls";
 import { initMusicPlayers } from "./music-player";
 import { initNavigation, initSmoothScroll } from "./nav-controller";
 import { initNightAtelier } from "./night-atelier";
@@ -39,6 +40,7 @@ export async function bootSite(): Promise<void> {
   initHeroScrollButton();
   initLazyImagesFallback();
   initLightboxControls();
+  initJourneyControls();
   initNightAtelier();
   initAboutToolsMarquee();
   initMusicPlayers();
