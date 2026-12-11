@@ -328,6 +328,10 @@
   font-family: "Share Tech Mono", monospace;
 }
 
+.journey-tl-item[hidden] {
+  display: none !important;
+}
+
 .journey-tl-item.journey-right {
   justify-content: flex-start;
   padding-right: 0;

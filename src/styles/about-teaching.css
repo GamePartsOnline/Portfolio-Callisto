@@ -25,6 +25,9 @@
 
 .teaching-cta-wrap {
   margin-top: var(--spacing-sm);
+  display: flex;
+  justify-content: center;
+  text-align: center;
 }
 
 .teaching-testimonials {
