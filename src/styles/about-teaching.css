@@ -45,24 +45,18 @@
 
 .teaching-testimonials-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  /* Colonnes de 320 px minimum ; un avis seul prend la largeur, limitee par la carte. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 20px;
 }
 
-@media (max-width: 900px) {
-  .teaching-testimonials-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 560px) {
-  .teaching-testimonials-grid {
-    grid-template-columns: 1fr;
-  }
+.teaching-testimonial-blockquote {
+  margin: 0;
 }
 
 .teaching-testimonial-card {
   margin: 0;
+  max-width: 72ch;
   padding: 24px;
   display: flex;
   flex-direction: column;
@@ -78,6 +72,9 @@
   font-size: 0.95rem;
   line-height: 1.75;
   color: #f1f5f9;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
 .teaching-testimonial-footer {

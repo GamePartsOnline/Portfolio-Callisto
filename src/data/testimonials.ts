@@ -14,10 +14,10 @@ export interface Testimonial {
  * La section reste masquee sur le site tant qu'aucune entree n'a `approved: true`.
  * Exemple d'entree :
  * {
- *   id: "elia-2025",
- *   author: "Elia B.",
- *   contextFr: "Stage PAO & Graphisme · GPO SARL (2025)",
- *   contextEn: "DTP & Graphic Design Internship · GPO SARL (2025)",
+ *   id: "prenom-annee",
+ *   author: "Prenom N.",
+ *   contextFr: "Stage PAO & Graphisme · GPO SARL (2026)",
+ *   contextEn: "DTP & Graphic Design Internship · GPO SARL (2026)",
  *   quoteFr: "...",
  *   quoteEn: "...",
  *   approved: true,
@@ -25,10 +25,10 @@ export interface Testimonial {
  */
 export const testimonials: Testimonial[] = [
   {
-    id: "elia-2025",
+    id: "elia-2026",
     author: "Elia B.",
-    contextFr: "Stage PAO & Graphisme · GPO SARL (2025)",
-    contextEn: "DTP & Graphic Design Internship · GPO SARL (2025)",
+    contextFr: "Stage PAO & Graphisme · GPO SARL (2026)",
+    contextEn: "DTP & Graphic Design Internship · GPO SARL (2026)",
     quoteFr:
       "Ce stage chez GPO SARL m'a beaucoup servi et m'a permis de développer mes compétences. Grâce à ce stage, j'ai appris certains métiers qui m'ont permis de comprendre ce que je voulais faire plus tard, et surtout j'ai appris à me servir des licences Adobe. J'ai appris à utiliser les règles, les courbes de Bézier, à vectoriser des illustrations sur Illustrator, et enfin la mise en page des textes et images sur InDesign.",
     quoteEn:
