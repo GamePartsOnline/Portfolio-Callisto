@@ -36,4 +36,15 @@ export const testimonials: Testimonial[] = [
     /* Accord d'Elia confirme le 2026-12-14. */
     approved: true,
   },
+  {
+    id: "meline-2026",
+    author: "Méline M.",
+    contextFr: "Stage Design Graphique (1re année) · GPO SARL (2026)",
+    contextEn: "1st-Year Graphic Design Internship · GPO SARL (2026)",
+    quoteFr:
+      "Durant mon stage de première année en design graphique au sein de l'entreprise GPO SARL, j'ai eu l'occasion de développer toutes sortes de connaissances. On m'a notamment permis d'approfondir mes connaissances pratiques concernant la suite Adobe de manière concrète, en m'essayant à la rénovation de graphisme de jeu d'arcade. Découverte de la tablette graphique, organisation de mon travail (ordre de réalisation, classement des calques...), découverte de nouveaux outils de la suite, initiation à des applications de recherche de typographie et utilisation de l'imprimante grand format Roland VS-640. Je remercie Mme Charton d'avoir accepté de me transmettre ces connaissances avec pédagogie et implication pendant toute la durée de mon stage.",
+    quoteEn:
+      "During my first-year graphic design internship at GPO SARL, I had the opportunity to develop all kinds of skills. In particular, I deepened my practical knowledge of the Adobe suite in a hands-on way by working on arcade game artwork restoration: discovering the graphics tablet, organizing my workflow (step order, layer management...), exploring new tools, learning typography identification apps, and using the Roland VS-640 wide-format printer. I thank Mrs. Charton for passing on her knowledge with pedagogy and dedication throughout my internship.",
+    approved: true,
+  },
 ];
