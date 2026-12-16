@@ -86,6 +86,8 @@ body.night .social-fixed-rail__link:focus-visible {
   .social-fixed-rail {
     position: relative;
     z-index: 1;
+    top: auto;
+    right: auto;
     transform: none;
     padding: 1.25rem 1rem 0.5rem;
   }

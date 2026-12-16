@@ -59,3 +59,6 @@ __pycache__/
 # assets/images/*.jpg
 # assets/images/*.png
 # !assets/images/.gitkeep
+
+# Originaux des oeuvres : jamais publies ni pousses (protection du 2026-12-16)
+sources_images/

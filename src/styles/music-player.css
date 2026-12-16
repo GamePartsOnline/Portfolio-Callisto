@@ -390,7 +390,7 @@ body.night .mp-byline {
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 767.98px) {
   body.is-scrolling-mobile .music-player {
     opacity: 0.18;
     transform: translateZ(0) translateY(12px) scale(0.96);

@@ -9,6 +9,22 @@ Allow: /
 Disallow: /docs/
 Disallow: /scripts/
 
+# Robots d'entraînement d'IA : refusés sur tout le site (oeuvres protégées,
+# opposition à la fouille de textes et de données, art. L. 122-5-3 CPI).
+# Les robots de recherche restent autorisés pour que le site reste trouvable.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: omgili
+Disallow: /
+
 # Plan du site — toutes les pages indexables.
 Sitemap: https://callistoarts.com/sitemap.xml
 

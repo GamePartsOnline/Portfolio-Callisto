@@ -329,11 +329,11 @@
       ]
     },
     {
-      "filename": "Restauration/contest/contest-01-base.jpg",
+      "filename": "Restauration/contest/contest-08-apres-majorettes.png",
       "category": "flipper",
       "title": "Gottlieb Contest : décors & stickers",
       "year": 2026,
-      "description": "Création et préparation PAO des décors de plateau et stickers de cibles pour le flipper Gottlieb Contest chez GPO SARL (novembre 2026).",
+      "description": "Restauration des décors du flipper Gottlieb Contest chez GPO SARL : relevé des pièces d'origine (photos avec cotes), puis redessin vectoriel des caches et stickers pour la réimpression. Travail réalisé par Elia B. pendant son stage, sous la direction de Callisto (novembre 2026).",
       "gallery": [
         "Restauration/contest/contest-01-base.jpg",
         "Restauration/contest/contest-02-decors-stickers.jpg",
@@ -341,7 +341,10 @@
         "Restauration/contest/contest-04-capron-02.jpg",
         "Restauration/contest/contest-05-capron-03.jpg",
         "Restauration/contest/contest-06-decor04.jpg",
-        "Restauration/contest/contest-07-decor05.jpg"
+        "Restauration/contest/contest-07-decor05.jpg",
+        "Restauration/contest/contest-08-apres-majorettes.png",
+        "Restauration/contest/contest-09-apres-mercure.png",
+        "Restauration/contest/contest-10-apres-10-points.png"
       ]
     },
     {
