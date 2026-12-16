@@ -169,11 +169,11 @@ const {
       )
     }
 
-    {showSocialRail && <SocialFixedRail />}
-
     <main id="main-content" class={mainClass} tabindex="-1">
       <slot />
     </main>
+
+    {showSocialRail && <SocialFixedRail />}
 
     <SiteFooter
       isHome={isHome}
